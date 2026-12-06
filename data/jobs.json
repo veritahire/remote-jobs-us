@@ -1,11 +1,1188 @@
 {
  "list": "remote-jobs-us",
  "title": "Remote US jobs",
- "generated_at": "2026-12-05T05:50Z",
+ "generated_at": "2026-12-06T05:50Z",
  "count": 300,
  "source": "VeritaHire - live US jobs read straight from employers' own career sites, re-checked daily",
  "license": "CC BY 4.0 - credit \"VeritaHire (veritahire.com)\"",
  "jobs": [
+  {
+   "title": "Certified Pharmacy Technician",
+   "employer": "CenterWell (Humana)",
+   "location": "Remote (AZ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21.50-$22.50/hr",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 04:44",
+   "url": "https://veritahire.com/j/115872149"
+  },
+  {
+   "title": "Care Management Support Assistant",
+   "employer": "Humana",
+   "location": "Remote (OR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$40,000 - $52,300 per year",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:09",
+   "url": "https://veritahire.com/j/115756580"
+  },
+  {
+   "title": "Coder IV - Surgical (Remote)",
+   "employer": "Cedars-sinai Marina Del Rey Hospital",
+   "location": "Remote (Los Angeles, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$37.77–$58.54/hr",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:33",
+   "url": "https://veritahire.com/j/115673927"
+  },
+  {
+   "title": "Substation Protection and Controls Engineer",
+   "employer": "Leidos",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$70K–$126K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 04:31",
+   "url": "https://veritahire.com/j/115669791"
+  },
+  {
+   "title": "Accounts Receivable Specialist - REMOTE",
+   "employer": "Labcorp",
+   "location": "Remote (Burlington, NC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$17.75–$21/hr",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/115646941"
+  },
+  {
+   "title": "Senior Data Engineer, Operational Excellence - EDA Infrastructure",
+   "employer": "NVIDIA USA",
+   "location": "Remote (WA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$158K–$299K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/115646002"
+  },
+  {
+   "title": "Personal Lines Producer (Ohio)",
+   "employer": "Insurance Office of America",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$60,000.00 annually",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:35",
+   "url": "https://veritahire.com/j/115568957"
+  },
+  {
+   "title": "Account Manager Associate - Commercial Lines",
+   "employer": "Insurance Office of America",
+   "location": "Remote (AL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$45,000 to $60,000 per year",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:35",
+   "url": "https://veritahire.com/j/115568566"
+  },
+  {
+   "title": "Account Manager - Commercial Lines (Real Estate, Condos)",
+   "employer": "Insurance Office of America",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$70,000 to $90,000 per year",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:35",
+   "url": "https://veritahire.com/j/115568558"
+  },
+  {
+   "title": "Solutions Engineer, Wireless - NJ, Remote",
+   "employer": "T-Mobile",
+   "location": "Remote (Parsippany, NJ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$136K–$246K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:09",
+   "url": "https://veritahire.com/j/115535736"
+  },
+  {
+   "title": "Staff Systems Engineer, Oracle CPQ (Remote)",
+   "employer": "Stryker",
+   "location": "Remote (Kalamazoo, MI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$103K–$171K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:07",
+   "url": "https://veritahire.com/j/115534178"
+  },
+  {
+   "title": "Staff Regulatory Affairs Specialist (Remote)",
+   "employer": "Stryker",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$78K–$130K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:07",
+   "url": "https://veritahire.com/j/115534173"
+  },
+  {
+   "title": "Staff Clinical Evaluation Specialist (Remote)",
+   "employer": "Stryker",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$96K–$160K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 01:07",
+   "url": "https://veritahire.com/j/115534166"
+  },
+  {
+   "title": "Principle Technical Architect, Technology & Digital, FT,08A-4:30P",
+   "employer": "Baptist Health",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$155015.78 - $201520.51 / year",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:30",
+   "url": "https://veritahire.com/j/115481415"
+  },
+  {
+   "title": "Senior Director Analyst - IAM & AI",
+   "employer": "Gartner",
+   "location": "Remote (CT)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$172K–$202K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:57",
+   "url": "https://veritahire.com/j/115833677"
+  },
+  {
+   "title": "Account Executive, Invest",
+   "employer": "Gartner",
+   "location": "Remote (MA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$101K–$140K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:57",
+   "url": "https://veritahire.com/j/115833669"
+  },
+  {
+   "title": "Sales Manager, Invest",
+   "employer": "Gartner",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$158K–$199K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:57",
+   "url": "https://veritahire.com/j/115833665"
+  },
+  {
+   "title": "CyberArk Certified Delivery Engineer",
+   "employer": "Aptask",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$80 - $90 per hour",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:45",
+   "url": "https://veritahire.com/j/115707946"
+  },
+  {
+   "title": "Senior Engineer - LOCA and Containment (Remote Eligible, U.S.)",
+   "employer": "GE Vernova",
+   "location": "Remote (Boston, MA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$111K",
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/115646181"
+  },
+  {
+   "title": "Regional Sales Manager",
+   "employer": "Service Experts",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:02",
+   "url": "https://veritahire.com/j/115731387"
+  },
+  {
+   "title": "Proposal Scheduler | Ohio (Remote)",
+   "employer": "Infrasource, A Quanta Services Company",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:04",
+   "url": "https://veritahire.com/j/115628666"
+  },
+  {
+   "title": "Proposal Scheduler | Texas (Remote)",
+   "employer": "Infrasource, A Quanta Services Company",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:04",
+   "url": "https://veritahire.com/j/115628619"
+  },
+  {
+   "title": "Senior Scheduler/Planner | Dallas, TX (Remote)",
+   "employer": "Infrasource, A Quanta Services Company",
+   "location": "Remote (Dallas, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 02:04",
+   "url": "https://veritahire.com/j/115628572"
+  },
+  {
+   "title": "Veterinary Group Medical Director",
+   "employer": "BluePearl",
+   "location": "Remote (MI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:34",
+   "url": "https://veritahire.com/j/115490442"
+  },
+  {
+   "title": "Apparel Sales Representative - Anderson/Greenville, South Carolina",
+   "employer": "Bsn Sports",
+   "location": "Remote (SC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:29",
+   "url": "https://veritahire.com/j/115479391"
+  },
+  {
+   "title": "Field Sales Professional- Eastern Idaho",
+   "employer": "Bsn Sports",
+   "location": "Remote (ID)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:29",
+   "url": "https://veritahire.com/j/115479387"
+  },
+  {
+   "title": "Field Sales Professional - Alaska",
+   "employer": "Bsn Sports",
+   "location": "Remote (AK)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:29",
+   "url": "https://veritahire.com/j/115479385"
+  },
+  {
+   "title": "Merchant Services Account Executive- Business Banking",
+   "employer": "PNC Bank",
+   "location": "Remote (GA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:10",
+   "url": "https://veritahire.com/j/115466426"
+  },
+  {
+   "title": "Account Closing Specialist",
+   "employer": "PNC Bank",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:09",
+   "url": "https://veritahire.com/j/115465970"
+  },
+  {
+   "title": "Operations Associate - Health Care Operations - Correspondence",
+   "employer": "PNC Bank",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:09",
+   "url": "https://veritahire.com/j/115465931"
+  },
+  {
+   "title": "Commercial Area Manager - Louisiana",
+   "employer": "Safelite",
+   "location": "Remote (LA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 03:57",
+   "url": "https://veritahire.com/j/115833392"
+  },
+  {
+   "title": "Accountant - Remote",
+   "employer": "Newmark",
+   "location": "Remote (Memphis, TN)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-06",
+   "last_confirmed": "2026-12-06 00:14",
+   "url": "https://veritahire.com/j/115471717"
+  },
+  {
+   "title": "Senior Associate, Digital Solutions Analyst",
+   "employer": "New York Life Investments",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$98K–$125K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 23:59",
+   "url": "https://veritahire.com/j/115454668"
+  },
+  {
+   "title": "Software Development Engineer (Full Stack)",
+   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
+   "location": "Remote (Work at Home, MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$72K–$159K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:59",
+   "url": "https://veritahire.com/j/115383081"
+  },
+  {
+   "title": "Senior Full-Stack Software Engineer, Specialty Pharmacy",
+   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
+   "location": "Remote (Work at Home, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$83K–$204K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:59",
+   "url": "https://veritahire.com/j/115382405"
+  },
+  {
+   "title": "Principal Software Engineer - Specialty Pharmacy",
+   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
+   "location": "Remote (Work at Home, MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$144K–$288K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:59",
+   "url": "https://veritahire.com/j/115382402"
+  },
+  {
+   "title": "Legal Intern, Contracts - Spring 2027",
+   "employer": "Golden Hippo",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "internship",
+   "pay_as_posted": "$18–$20/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:57",
+   "url": "https://veritahire.com/j/115379397"
+  },
+  {
+   "title": "Rare Disease Business Manager, Gattex (Colorado, Utah, Wyoming, Montana)",
+   "employer": "Takeda Pharmaceutical Company Limited",
+   "location": "Remote (CO)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$66.11 - $90.91",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:54",
+   "url": "https://veritahire.com/j/115377748"
+  },
+  {
+   "title": "Senior Product Manager",
+   "employer": "Maven Clinic",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$187,000 - $22,0000 per year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:59",
+   "url": "https://veritahire.com/j/115311237"
+  },
+  {
+   "title": "Psychiatric Nurse Practitioner (PMHNP) - Remote",
+   "employer": "Brave Health",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$125K–$135K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:42",
+   "url": "https://veritahire.com/j/115288430"
+  },
+  {
+   "title": "Non-QM Mortgage Account Executive",
+   "employer": "HomeXpress Mortgage Corp",
+   "location": "Remote (Tampa, FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$35K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:36",
+   "url": "https://veritahire.com/j/115283635"
+  },
+  {
+   "title": "Senior Project Manager, Event Marketing - Capital One Ad Solutions (Remote)",
+   "employer": "Capital One",
+   "location": "Remote (Richmond, VA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$162K–$184K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:22",
+   "url": "https://veritahire.com/j/115269204"
+  },
+  {
+   "title": "District Partnership Specialist, Los Angeles",
+   "employer": "IXL Learning",
+   "location": "Remote (Los Angeles, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$90K–$130K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:01",
+   "url": "https://veritahire.com/j/115256506"
+  },
+  {
+   "title": "Applications Support Analyst",
+   "employer": "Sanford Health",
+   "location": "Remote (WI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$26–$41.50/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 00:04",
+   "url": "https://veritahire.com/j/115164370"
+  },
+  {
+   "title": "Senior Manager, Field Kubernetes Engineering (EMEA)",
+   "employer": "Broadcom Inc.",
+   "location": "Remote (NC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$132K–$212K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 16:00",
+   "url": "https://veritahire.com/j/115047428"
+  },
+  {
+   "title": "Senior Director, Digital Product Management",
+   "employer": "Avantor",
+   "location": "Remote (IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$184K–$311K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 11:27",
+   "url": "https://veritahire.com/j/114925241"
+  },
+  {
+   "title": "Sales Representative - Philadelphia",
+   "employer": "Avantor",
+   "location": "Remote (NJ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$59K–$101K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 11:27",
+   "url": "https://veritahire.com/j/114925235"
+  },
+  {
+   "title": "SR Mgr. Customer Success",
+   "employer": "Alteryx",
+   "location": "Remote (MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$212K–$231K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:30",
+   "url": "https://veritahire.com/j/114910169"
+  },
+  {
+   "title": "Director, Americas Solutions Engineering",
+   "employer": "Alteryx",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$285K–$312K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:30",
+   "url": "https://veritahire.com/j/114910168"
+  },
+  {
+   "title": "Senior Systems Engineer - Platform Identity Engineering",
+   "employer": "Alteryx",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$127K–$138K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:30",
+   "url": "https://veritahire.com/j/114910167"
+  },
+  {
+   "title": "Government Programs Clinical Quality & HEDIS Specialist",
+   "employer": "USAble Mutual Insurance Company",
+   "location": "Remote (AR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$58K–$75K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:00",
+   "url": "https://veritahire.com/j/114906729"
+  },
+  {
+   "title": "Account Manager Strategic Accounts",
+   "employer": "USAble Mutual Insurance Company",
+   "location": "Remote (AR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$82K–$106K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:00",
+   "url": "https://veritahire.com/j/114906728"
+  },
+  {
+   "title": "Real World Biostatistician - RWE (remote, anywhere in US or Canada)",
+   "employer": "Syneos Health",
+   "location": "Remote (NC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$81K–$145K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:30",
+   "url": "https://veritahire.com/j/114894615"
+  },
+  {
+   "title": "Molecular Science Liaison - San Francisco",
+   "employer": "Caris",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$160K–$170K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:01",
+   "url": "https://veritahire.com/j/114872859"
+  },
+  {
+   "title": "Seasonal Tax Preparer (Remote)",
+   "employer": "CliftonLarsonAllen",
+   "location": "Remote (Phoenix, AZ)",
+   "remote": true,
+   "employment_type": "contract",
+   "pay_as_posted": "$28.20–$45.50/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:34",
+   "url": "https://veritahire.com/j/114843556"
+  },
+  {
+   "title": "Scheduling Specialist, Associate",
+   "employer": "UPMC",
+   "location": "Remote (Pittsburgh, PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$ 19.74-29.67 USD",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:25",
+   "url": "https://veritahire.com/j/114842807"
+  },
+  {
+   "title": "Customer Service Representative (Part Time)",
+   "employer": "UPMC",
+   "location": "Remote (Pittsburgh, PA)",
+   "remote": true,
+   "employment_type": "part_time",
+   "pay_as_posted": "$ 19.8-30.4 USD",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:25",
+   "url": "https://veritahire.com/j/114842785"
+  },
+  {
+   "title": "Medical Assistant- Remote",
+   "employer": "UPMC",
+   "location": "Remote (Allison Park, PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$ 18.59-27.96 USD",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:25",
+   "url": "https://veritahire.com/j/114842544"
+  },
+  {
+   "title": "Client Success Director",
+   "employer": "Greystone Technology",
+   "location": "Remote (CO)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$120K–$140K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 01:01",
+   "url": "https://veritahire.com/j/114842260"
+  },
+  {
+   "title": "Junior Embedded Software Engineer (cleared)",
+   "employer": "General Dynamics Mission Systems",
+   "location": "Remote (Telework, MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$108,440.00 /Yr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:53",
+   "url": "https://veritahire.com/j/114832745"
+  },
+  {
+   "title": "DIGITAL SOLUTIONS INSTALLER-(REMOTE)",
+   "employer": "Compass Group USA",
+   "location": "Remote (NJ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$75K–$85K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:20",
+   "url": "https://veritahire.com/j/114812807"
+  },
+  {
+   "title": "Warehousing & Logistics Manager",
+   "employer": "Mondelez International",
+   "location": "Remote",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$122K–$168K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:40",
+   "url": "https://veritahire.com/j/114807375"
+  },
+  {
+   "title": "Manager, Information Security Architect",
+   "employer": "Mondelez International",
+   "location": "Remote",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$122K–$168K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:40",
+   "url": "https://veritahire.com/j/114807371"
+  },
+  {
+   "title": "Sales Development Representative (MST Time Zone)",
+   "employer": "RR Donnelley",
+   "location": "Remote (Logan, UT)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$45,300 to $65,300 / year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:38",
+   "url": "https://veritahire.com/j/114806190"
+  },
+  {
+   "title": "Digital Press Operator Apprentice 3rd Shift",
+   "employer": "RR Donnelley",
+   "location": "Remote (Cudahy, WI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$20–$26/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:38",
+   "url": "https://veritahire.com/j/114806130"
+  },
+  {
+   "title": "Financial Counselor-Remote",
+   "employer": "Mayo Clinic",
+   "location": "Remote (Rochester, MN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80 an hour",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:30",
+   "url": "https://veritahire.com/j/114790549"
+  },
+  {
+   "title": "Sr. AI/ML Engineer - Shared Services Automation-Remote",
+   "employer": "Mayo Clinic",
+   "location": "Remote (Rochester, MN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80 an hour",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:30",
+   "url": "https://veritahire.com/j/114790547"
+  },
+  {
+   "title": "Application Analyst III - Shared Service Delivery-Remote",
+   "employer": "Mayo Clinic",
+   "location": "Remote (Rochester, MN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80 an hour",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:30",
+   "url": "https://veritahire.com/j/114790545"
+  },
+  {
+   "title": "Executive Legal Assistant - Litigation",
+   "employer": "Davis Wright Tremaine LLP",
+   "location": "Remote (DC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$54.36 to $60.00 hourly",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:28",
+   "url": "https://veritahire.com/j/114784066"
+  },
+  {
+   "title": "Global Product Marketing Manager, ROS - Remote",
+   "employer": "Siemens Healthineers",
+   "location": "Remote (Palo Alto, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$143K–$197K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:20",
+   "url": "https://veritahire.com/j/114780323"
+  },
+  {
+   "title": "Engineer Project Manager, Water/ Wastewater",
+   "employer": "Hunter International Recruiting",
+   "location": "Remote (Coeur D Alene, ID)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$125000 - $175000 per year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:02",
+   "url": "https://veritahire.com/j/114724166"
+  },
+  {
+   "title": "Sr. Sales Representative, Bioproduction Research and Safety (Maryland)",
+   "employer": "Patheon",
+   "location": "Remote (MD)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$71K–$105K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:59",
+   "url": "https://veritahire.com/j/114716586"
+  },
+  {
+   "title": "Senior Data Security Analyst | Remote",
+   "employer": "Tti, Inc.",
+   "location": "Remote (Fort Worth, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$120K–$140K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:49",
+   "url": "https://veritahire.com/j/114710520"
+  },
+  {
+   "title": "Customer Sales Manager I",
+   "employer": "Lamb Weston",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$86K–$130K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:48",
+   "url": "https://veritahire.com/j/114710364"
+  },
+  {
+   "title": "Account Management Consultant, Client Services - Payment Network - Remote",
+   "employer": "UnitedHealth Group",
+   "location": "Remote (Eden Prairie, MN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$112,700 - $193,200 annually",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:50",
+   "url": "https://veritahire.com/j/114706844"
+  },
+  {
+   "title": "Senior Data Analyst - Revenue Cycle - Remote",
+   "employer": "UnitedHealth Group",
+   "location": "Remote (Dallas, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$91,700 - $163,700 annually",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:50",
+   "url": "https://veritahire.com/j/114706645"
+  },
+  {
+   "title": "Director, Revenue Optimization - Remote",
+   "employer": "UnitedHealth Group",
+   "location": "Remote (Plymouth, MN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$135K–$231K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:50",
+   "url": "https://veritahire.com/j/114706635"
+  },
+  {
+   "title": "Senior Project Manager (Remote EST Contract Role)",
+   "employer": "Vertexcareers Atriumworks",
+   "location": "Remote (Boston, MA)",
+   "remote": true,
+   "employment_type": "contract",
+   "pay_as_posted": "$90-100 / hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:46",
+   "url": "https://veritahire.com/j/114705591"
+  },
+  {
+   "title": "Senior Director, Enterprise Dependency & Risk Management",
+   "employer": "Cencora",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$150K–$235K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:44",
+   "url": "https://veritahire.com/j/114698920"
+  },
+  {
+   "title": "Technical Consultant II",
+   "employer": "Cencora",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$76K–$119K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:44",
+   "url": "https://veritahire.com/j/114698895"
+  },
+  {
+   "title": "Territory Manager - Animal Health",
+   "employer": "Cencora",
+   "location": "Remote (VT)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$62K–$98K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:44",
+   "url": "https://veritahire.com/j/114698860"
+  },
+  {
+   "title": "Customer Quality Engineer III",
+   "employer": "TE Connectivity",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$94K–$140K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:38",
+   "url": "https://veritahire.com/j/114697417"
+  },
+  {
+   "title": "Mobility Advisor II (Remote)",
+   "employer": "Weichert",
+   "location": "Remote (Irvine, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$50K–$70K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:38",
+   "url": "https://veritahire.com/j/114687891"
+  },
+  {
+   "title": "Business Systems Analyst",
+   "employer": "Dexcom",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$68K–$114K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:33",
+   "url": "https://veritahire.com/j/114686601"
+  },
+  {
+   "title": "SW Development Engineer 1",
+   "employer": "Dexcom",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$68K–$114K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:33",
+   "url": "https://veritahire.com/j/114686593"
+  },
+  {
+   "title": "Photonics Integration Engineer, MTS",
+   "employer": "Micron Technology",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$131,000.00 - $241,000.00 a year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:34",
+   "url": "https://veritahire.com/j/114685025"
+  },
+  {
+   "title": "Regional Payroll Director, Americas (Bilingual, English & Spanish Required)",
+   "employer": "NielsenIQ",
+   "location": "Remote (Chicago, IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$132K–$182K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:26",
+   "url": "https://veritahire.com/j/114670492"
+  },
+  {
+   "title": "Account Director - Agencies",
+   "employer": "NielsenIQ",
+   "location": "Remote (Chicago, IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$98K–$150K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:26",
+   "url": "https://veritahire.com/j/114670485"
+  },
+  {
+   "title": "Director, Sales - Retail Merchandising Analytics (Pricing/Assortment Data Solutions)",
+   "employer": "NielsenIQ",
+   "location": "Remote (Chicago, IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$118K–$130K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:26",
+   "url": "https://veritahire.com/j/114670480"
+  },
+  {
+   "title": "Associate Attorney - Silica Defense - CA",
+   "employer": "Segal Mccambridge",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$115,000-$175,000 annually",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114669875"
+  },
+  {
+   "title": "Regional Director - Central",
+   "employer": "Animal Dermatology Group, Inc",
+   "location": "Remote (UT)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$165K–$185K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:27",
+   "url": "https://veritahire.com/j/114669837"
+  },
+  {
+   "title": "Regional Operations Director - Northeast",
+   "employer": "Animal Dermatology Group, Inc",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$165K–$185K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:27",
+   "url": "https://veritahire.com/j/114669835"
+  },
+  {
+   "title": "Regional Operations Director - Southeast",
+   "employer": "Animal Dermatology Group, Inc",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$165K–$185K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:27",
+   "url": "https://veritahire.com/j/114669834"
+  },
+  {
+   "title": "Senior EPM Engineer",
+   "employer": "Autodesk",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$101K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:29",
+   "url": "https://veritahire.com/j/114661365"
+  },
+  {
+   "title": "Senior Manager, Field Analytics & Insights",
+   "employer": "Autodesk",
+   "location": "Remote (MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$121K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:29",
+   "url": "https://veritahire.com/j/114661315"
+  },
+  {
+   "title": "Principal, Field Systems",
+   "employer": "Autodesk",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$124K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:29",
+   "url": "https://veritahire.com/j/114661303"
+  },
+  {
+   "title": "Jr Project Manager",
+   "employer": "Acosta Group",
+   "location": "Remote (OR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$98000.00 - $98000.00 a year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:25",
+   "url": "https://veritahire.com/j/114659661"
+  },
+  {
+   "title": "Environmental Senior Account Manager - Central & Upstate New York",
+   "employer": "SGS",
+   "location": "Remote (Central & Upstate NY, NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$85K–$110K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114658888"
+  },
+  {
+   "title": "Sales Development Manager - Atlanta",
+   "employer": "Bosch Group",
+   "location": "Remote (Atlanta, GA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$70K–$85K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114658084"
+  },
+  {
+   "title": "Sales Development Manager - New York City",
+   "employer": "Bosch Group",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$80K–$100K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114658073"
+  },
+  {
+   "title": "Area Sales Manager",
+   "employer": "Bosch Group",
+   "location": "Remote (Columbus, OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$75K–$90K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114658061"
+  },
+  {
+   "title": "Electrical Engineer - REMOTE",
+   "employer": "System One",
+   "location": "Remote (Norfolk, VA)",
+   "remote": true,
+   "employment_type": "contract",
+   "pay_as_posted": "$52.50–$72.50/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:25",
+   "url": "https://veritahire.com/j/114656975"
+  },
+  {
+   "title": "Telehealth Care Support Associate",
+   "employer": "CenterWell (Humana)",
+   "location": "Remote (OR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$43,000 - $56,200 per year",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:21",
+   "url": "https://veritahire.com/j/114654336"
+  },
+  {
+   "title": "Sales Manager_ NYISO",
+   "employer": "Engie",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$102K–$156K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/114646458"
+  },
+  {
+   "title": "Senior AI Tools Engineer, SRE Operations - GeForce NOW",
+   "employer": "NVIDIA USA",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$180K–$344K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/114642480"
+  },
+  {
+   "title": "Service Operations Director of Fulfillment",
+   "employer": "NVIDIA USA",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$232K–$436K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/114642458"
+  },
+  {
+   "title": "Field Service Engineer-2",
+   "employer": "Illinois Tool Works",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": "$43.00 to $46.00 per hour",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 01:58",
+   "url": "https://veritahire.com/j/114633492"
+  },
   {
    "title": "Retirement Plan Operations Specialist",
    "employer": "Guidant Financial",
@@ -14,18 +1191,18 @@
    "employment_type": "full_time",
    "pay_as_posted": "$23.55 per hour",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:23",
+   "last_confirmed": "2026-12-06 01:35",
    "url": "https://veritahire.com/j/114579554"
   },
   {
    "title": "Partnership Manager",
    "employer": "Zirtual",
-   "location": "Remote (NJ)",
+   "location": "Remote (OH)",
    "remote": true,
    "employment_type": "full_time",
    "pay_as_posted": "$60K–$80K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:12",
+   "last_confirmed": "2026-12-06 01:24",
    "url": "https://veritahire.com/j/114567682"
   },
   {
@@ -36,7 +1213,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$178K–$268K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:54",
+   "last_confirmed": "2026-12-06 01:04",
    "url": "https://veritahire.com/j/114543920"
   },
   {
@@ -47,7 +1224,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$115K–$145K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:42",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523602"
   },
   {
@@ -58,7 +1235,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$110K–$140K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:42",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523590"
   },
   {
@@ -69,7 +1246,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$170K–$190K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:42",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523572"
   },
   {
@@ -80,7 +1257,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$78K–$146K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:37",
+   "last_confirmed": "2026-12-06 00:43",
    "url": "https://veritahire.com/j/114514686"
   },
   {
@@ -91,7 +1268,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$30–$43/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:37",
+   "last_confirmed": "2026-12-06 00:43",
    "url": "https://veritahire.com/j/114514641"
   },
   {
@@ -102,7 +1279,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$112K–$117K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-06 00:40",
    "url": "https://veritahire.com/j/114503336"
   },
   {
@@ -113,7 +1290,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$60K–$70K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114503284"
   },
   {
@@ -124,7 +1301,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$150K–$200K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114503278"
   },
   {
@@ -135,7 +1312,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$150K–$200K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114503272"
   },
   {
@@ -146,7 +1323,7 @@
    "employment_type": "contract",
    "pay_as_posted": "$49 - $53 per hour",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:29",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114501463"
   },
   {
@@ -157,7 +1334,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$206K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:22",
+   "last_confirmed": "2026-12-06 00:34",
    "url": "https://veritahire.com/j/114487819"
   },
   {
@@ -168,19 +1345,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$17.62 - $22.38 / hour",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:21",
+   "last_confirmed": "2026-12-06 00:30",
    "url": "https://veritahire.com/j/114487018"
-  },
-  {
-   "title": "Registrations Specialist (West Region)",
-   "employer": "Bsn Sports",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21.97/hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:20",
-   "url": "https://veritahire.com/j/114484337"
   },
   {
    "title": "Director, Field Marketing",
@@ -190,7 +1356,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$175K–$185K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:03",
+   "last_confirmed": "2026-12-06 00:14",
    "url": "https://veritahire.com/j/114464023"
   },
   {
@@ -201,7 +1367,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$101K–$227K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:02",
+   "last_confirmed": "2026-12-06 00:13",
    "url": "https://veritahire.com/j/114462852"
   },
   {
@@ -212,19 +1378,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$81K–$116K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:02",
+   "last_confirmed": "2026-12-06 00:13",
    "url": "https://veritahire.com/j/114462814"
-  },
-  {
-   "title": "Virtual Payment Advisor",
-   "employer": "PNC Bank",
-   "location": "Remote (VA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$55K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:57",
-   "url": "https://veritahire.com/j/114456337"
   },
   {
    "title": "Clinical Application Manager - Remote USA",
@@ -234,7 +1389,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$145K–$160K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:56",
+   "last_confirmed": "2026-12-06 00:07",
    "url": "https://veritahire.com/j/114455144"
   },
   {
@@ -245,7 +1400,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$75K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:52",
+   "last_confirmed": "2026-12-06 00:00",
    "url": "https://veritahire.com/j/114451793"
   },
   {
@@ -256,7 +1411,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$112K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:59",
    "url": "https://veritahire.com/j/114446899"
   },
   {
@@ -267,7 +1422,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$93K–$133K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:59",
    "url": "https://veritahire.com/j/114446890"
   },
   {
@@ -278,19 +1433,8 @@
    "employment_type": "full_time",
    "pay_as_posted": "$200K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:59",
    "url": "https://veritahire.com/j/114446887"
-  },
-  {
-   "title": "Eagle RIA Operations Manager",
-   "employer": "New York Life Investments",
-   "location": "Remote (CO)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$81K–$116K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
-   "url": "https://veritahire.com/j/114446882"
   },
   {
    "title": "Senior Specialist, National Quality Improvement RN- Clinical Investigation- (Remote)",
@@ -300,7 +1444,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$49K–$107K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114446083"
   },
   {
@@ -311,7 +1455,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$72K–$157K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114446073"
   },
   {
@@ -322,7 +1466,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$14.76–$31.97/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114446042"
   },
   {
@@ -333,7 +1477,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$65K–$94K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114445517"
   },
   {
@@ -344,7 +1488,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$149K–$198K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:39",
+   "last_confirmed": "2026-12-05 23:54",
    "url": "https://veritahire.com/j/114437098"
   },
   {
@@ -355,7 +1499,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$149K–$198K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:39",
+   "last_confirmed": "2026-12-05 23:54",
    "url": "https://veritahire.com/j/114437078"
   },
   {
@@ -366,7 +1510,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$150K–$200K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:39",
+   "last_confirmed": "2026-12-05 23:54",
    "url": "https://veritahire.com/j/114437055"
   },
   {
@@ -377,7 +1521,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$100K–$120K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:32",
+   "last_confirmed": "2026-12-05 23:40",
    "url": "https://veritahire.com/j/114429667"
   },
   {
@@ -388,7 +1532,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$100K–$175K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:28",
+   "last_confirmed": "2026-12-05 23:38",
    "url": "https://veritahire.com/j/114426607"
   },
   {
@@ -399,7 +1543,7 @@
    "employment_type": "part_time",
    "pay_as_posted": "$34/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:28",
+   "last_confirmed": "2026-12-05 23:37",
    "url": "https://veritahire.com/j/114426348"
   },
   {
@@ -410,7 +1554,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$100,000 to $125,000 annually",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:21",
+   "last_confirmed": "2026-12-05 23:29",
    "url": "https://veritahire.com/j/114412161"
   },
   {
@@ -421,7 +1565,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$150,000 - $160,000 annually",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:21",
+   "last_confirmed": "2026-12-05 23:29",
    "url": "https://veritahire.com/j/114412140"
   },
   {
@@ -432,7 +1576,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$34K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:17",
+   "last_confirmed": "2026-12-05 23:27",
    "url": "https://veritahire.com/j/114405285"
   },
   {
@@ -443,7 +1587,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$118K–$162K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:16",
+   "last_confirmed": "2026-12-05 23:26",
    "url": "https://veritahire.com/j/114404406"
   },
   {
@@ -454,7 +1598,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$145,000.00 to $155,000.00 annually",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:13",
+   "last_confirmed": "2026-12-05 23:24",
    "url": "https://veritahire.com/j/114401429"
   },
   {
@@ -465,7 +1609,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$18-25/hour",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:38",
+   "last_confirmed": "2026-12-06 05:04",
    "url": "https://veritahire.com/j/114393148"
   },
   {
@@ -476,7 +1620,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$16.00-$18.00 per hour",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:38",
+   "last_confirmed": "2026-12-06 05:04",
    "url": "https://veritahire.com/j/114393132"
   },
   {
@@ -487,7 +1631,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$35/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:08",
+   "last_confirmed": "2026-12-05 23:18",
    "url": "https://veritahire.com/j/114391991"
   },
   {
@@ -498,7 +1642,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$22.50–$36/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:03",
+   "last_confirmed": "2026-12-05 23:12",
    "url": "https://veritahire.com/j/114385988"
   },
   {
@@ -509,7 +1653,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$65K–$75K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:03",
+   "last_confirmed": "2026-12-05 23:17",
    "url": "https://veritahire.com/j/114385346"
   },
   {
@@ -520,7 +1664,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$175K–$200K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:01",
+   "last_confirmed": "2026-12-05 23:13",
    "url": "https://veritahire.com/j/114381744"
   },
   {
@@ -531,7 +1675,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$50,000.00 - $70,000.00 Base+Commission/year",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:59",
+   "last_confirmed": "2026-12-05 23:14",
    "url": "https://veritahire.com/j/114377344"
   },
   {
@@ -542,7 +1686,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$75K–$83K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:59",
+   "last_confirmed": "2026-12-05 23:15",
    "url": "https://veritahire.com/j/114376914"
   },
   {
@@ -553,7 +1697,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$85K–$92K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:59",
+   "last_confirmed": "2026-12-05 23:15",
    "url": "https://veritahire.com/j/114376884"
   },
   {
@@ -564,7 +1708,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$45K–$54K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:54",
+   "last_confirmed": "2026-12-05 23:13",
    "url": "https://veritahire.com/j/114365890"
   },
   {
@@ -575,7 +1719,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$157K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
+   "last_confirmed": "2026-12-05 23:08",
    "url": "https://veritahire.com/j/114356301"
   },
   {
@@ -586,943 +1730,140 @@
    "employment_type": "full_time",
    "pay_as_posted": "$63.51 - $87.31",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
+   "last_confirmed": "2026-12-05 22:54",
    "url": "https://veritahire.com/j/114356289"
   },
   {
-   "title": "Specialty Business Manager, Derm - Salt Lake City S, UT",
-   "employer": "Takeda Pharmaceutical Company Limited",
-   "location": "Remote (UT)",
+   "title": "Patient Access Specialist (Differential Waiver) - Prior Authorization",
+   "employer": "Sanford Health",
+   "location": "Remote (MN)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$63.51 - $87.31",
+   "employment_type": null,
+   "pay_as_posted": "$16.50–$26.50/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114356266"
+   "last_confirmed": "2026-12-06 00:04",
+   "url": "https://veritahire.com/j/115392089"
   },
   {
-   "title": "Account Executive",
-   "employer": "LG Ad Solutions",
-   "location": "Remote (Los Angeles, CA)",
+   "title": "Bilingual (Spanish) Senior Lead Account Executive - Global Partner Operations (Remote-Eligible)",
+   "employer": "Capital One",
+   "location": "Remote (Riverwoods, IL)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$135K",
+   "employment_type": null,
+   "pay_as_posted": "$138K–$158K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114356153"
+   "last_confirmed": "2026-12-05 21:23",
+   "url": "https://veritahire.com/j/115269951"
   },
   {
-   "title": "RN Preoperative - GI - FT - (Remote)",
-   "employer": "Prosser Memorial Health",
-   "location": "Remote (Prosser, WA)",
+   "title": "Manager, Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)",
+   "employer": "Capital One",
+   "location": "Remote (Richmond, VA)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$43.09–$79.71/hr",
+   "employment_type": null,
+   "pay_as_posted": "$138K–$158K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114356095"
+   "last_confirmed": "2026-12-05 21:22",
+   "url": "https://veritahire.com/j/115269202"
   },
   {
-   "title": "Senior Marketing Researcher",
-   "employer": "Snap Inc.",
-   "location": "Remote (MA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$157K–$235K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114355803"
-  },
-  {
-   "title": "Multi-Site Aesthetic Nurse Specialist, RN",
-   "employer": "Chapter Aesthetic Studio",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$70K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114355718"
-  },
-  {
-   "title": "Sr Manager, Enterprise Data Platform & Governance",
-   "employer": "Kestra Medical Technologies Inc.",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$185K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114345380"
-  },
-  {
-   "title": "Senior Product Designer",
-   "employer": "Adonis",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$180K–$200K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114345160"
-  },
-  {
-   "title": "Private Markets Senior Associate",
-   "employer": "Allocate",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$110K–$140K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114345002"
-  },
-  {
-   "title": "Strategic Consultant, Investor",
-   "employer": "Sensor Tower",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$110K–$125K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344576"
-  },
-  {
-   "title": "Global Equity Admin",
-   "employer": "Notion",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$160,000 - $200,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344478"
-  },
-  {
-   "title": "Software Engineer, Trust & Safety",
-   "employer": "Notion",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$170,000 - $230,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344463"
-  },
-  {
-   "title": "Program Manager, Digital and Scaled Outcomes (Customer Success)",
-   "employer": "Notion",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$210K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344456"
-  },
-  {
-   "title": "Director, Sales, Child-Maternal & Emergency Care",
-   "employer": "Shiftwizard By Healthstream",
-   "location": "Remote (TN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$101K–$125K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:43",
-   "url": "https://veritahire.com/j/114343195"
-  },
-  {
-   "title": "Asset Operations Manager",
-   "employer": "Shiftwizard By Healthstream",
-   "location": "Remote (TN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$90K–$115K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:43",
-   "url": "https://veritahire.com/j/114343191"
-  },
-  {
-   "title": "Senior Manager, Field Marketing",
-   "employer": "Telcor Inc",
-   "location": "Remote (NE)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$140K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:43",
-   "url": "https://veritahire.com/j/114342860"
-  },
-  {
-   "title": "Staff Product Security Engineer",
-   "employer": "Serve Robotics",
-   "location": "Remote (los angeles, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$180K–$235K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114340621"
-  },
-  {
-   "title": "Staff Cloud Security Engineer",
-   "employer": "Serve Robotics",
-   "location": "Remote (los angeles, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$180K–$235K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114340619"
-  },
-  {
-   "title": "Staff Information Security Engineer",
-   "employer": "Serve Robotics",
-   "location": "Remote (los angeles, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$180K–$235K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114340613"
-  },
-  {
-   "title": "Senior Backend Engineer",
-   "employer": "Chief",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$160,000 - $170,000/yr",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114340535"
-  },
-  {
-   "title": "Key Account Executive (Accounts $50 million - $1 billion) - Eastern US",
-   "employer": "Rithum LinkedIn Board",
-   "location": "Remote (GA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$200,000-$275,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114340009"
-  },
-  {
-   "title": "Documentation Engineer",
-   "employer": "Astronomer",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$150K–$165K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339825"
-  },
-  {
-   "title": "Senior HR Technology Partner (Workday)",
-   "employer": "WelbeHealth",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$90K–$119K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339431"
-  },
-  {
-   "title": "Solutions Engineer",
-   "employer": "Neo4j",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$200K–$225K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339376"
-  },
-  {
-   "title": "Research Engineer, Evaluations, Ringtest",
-   "employer": "Astera Institute",
-   "location": "Remote (Emerybille, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$240k - $290k per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339110"
-  },
-  {
-   "title": "Scientific Editor, Ringtest",
-   "employer": "Astera Institute",
-   "location": "Remote (Emerybille, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$160k - $190k per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339103"
-  },
-  {
-   "title": "Electro-Mechanical Field Service Technician",
-   "employer": "Waukesha Gas Engines",
-   "location": "Remote (CO)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$60,240 to $90,360 annually",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:39",
-   "url": "https://veritahire.com/j/114336954"
-  },
-  {
-   "title": "FP&A Manager, Corporate & EPD",
-   "employer": "Ironcladhq",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$145K–$165K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114334342"
-  },
-  {
-   "title": "Senior Director, Global Sales Strategy and Operations",
-   "employer": "Ironcladhq",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$235K–$285K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114334339"
-  },
-  {
-   "title": "Senior Staff Technical Program Manager, Observability",
-   "employer": "Cribl",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$153K–$239K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114333947"
-  },
-  {
-   "title": "Senior Commercial Project Manager - Workspace Construction",
-   "employer": "Turner Townsend",
-   "location": "Remote (Seattle, WA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$120K-$180K per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333388"
-  },
-  {
-   "title": "Commercial Project Manager - Retail Construction",
-   "employer": "Turner Townsend",
-   "location": "Remote (Seattle, WA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$100K-$140K per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333381"
-  },
-  {
-   "title": "Oracle Cloud Enterprise Performance Management (EPM) Senior Business Analyst (Remote Eligible)",
-   "employer": "Ohio University",
-   "location": "Remote (Athens, OH)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$59K–$98K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333339"
-  },
-  {
-   "title": "Oracle Cloud Time & Labor Lead (Remote Eligible)",
-   "employer": "Ohio University",
-   "location": "Remote (Athens, OH)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$95K–$163K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333338"
-  },
-  {
-   "title": "Oracle Cloud Payroll Functional Lead (Remote Eligible)",
-   "employer": "Ohio University",
-   "location": "Remote (Athens, OH)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$95K–$163K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333336"
-  },
-  {
-   "title": "Parts Counter Sales Representative",
-   "employer": "Truck Centers, Inc",
-   "location": "Remote (South Bend, IN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21.34 - $32.01 per hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114331706"
-  },
-  {
-   "title": "Enterprise Sales Leader - Technology and Telecommunications",
-   "employer": "Qualtrics",
-   "location": "Remote (KS)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$330K–$543K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114330819"
-  },
-  {
-   "title": "Senior Analyst, Nursing Research & Analytics",
-   "employer": "Qualtrics",
-   "location": "Remote (KS)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$87K–$106K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114330785"
-  },
-  {
-   "title": "Virtual School Nurse",
-   "employer": "Fullmind",
-   "location": "Remote (AZ)",
-   "remote": true,
-   "employment_type": "contract",
-   "pay_as_posted": "$45–$60/hr",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:35",
-   "url": "https://veritahire.com/j/114329732"
-  },
-  {
-   "title": "Virtual Japanese Language Educator (Cert Required)",
-   "employer": "Fullmind",
-   "location": "Remote (GA)",
-   "remote": true,
-   "employment_type": "contract",
-   "pay_as_posted": "$45/hr",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:35",
-   "url": "https://veritahire.com/j/114329710"
-  },
-  {
-   "title": "Virtual Italian Language Educator (Cert Required)",
-   "employer": "Fullmind",
-   "location": "Remote (CT)",
-   "remote": true,
-   "employment_type": "contract",
-   "pay_as_posted": "$56K–$57K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:35",
-   "url": "https://veritahire.com/j/114329691"
-  },
-  {
-   "title": "Technical Sales Manager - Warehouse Automation",
-   "employer": "Signode",
-   "location": "Remote (Roselle, IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$125K–$150K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:33",
-   "url": "https://veritahire.com/j/114327829"
-  },
-  {
-   "title": "Automated Logic- Mission Critical Project Executive- Sullivan, IN area",
-   "employer": "Carrier",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$96,000.00 - $192,000.00 annually",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:33",
-   "url": "https://veritahire.com/j/114326886"
-  },
-  {
-   "title": "Data Center Start-Up and Commissioning Leader",
-   "employer": "Carrier",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$117,500.00 - $234,500.00 annually",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:33",
-   "url": "https://veritahire.com/j/114326841"
-  },
-  {
-   "title": "HVAC Data Center Chiller Technician - Foreman - Oklaunion /Vernon/ Wichita Falls TX - Union",
-   "employer": "Carrier",
-   "location": "Remote (TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$38.00 - $76.00 per hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:33",
-   "url": "https://veritahire.com/j/114326623"
-  },
-  {
-   "title": "Registered Nurse (RN), Case Management - Remote",
-   "employer": "Allied Benefit Systems",
-   "location": "Remote (Allied Benefit Systems - CHICAGO, IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$80,000.00 - $90,000.00 Salary",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:32",
-   "url": "https://veritahire.com/j/114324721"
-  },
-  {
-   "title": "Mission Manager",
-   "employer": "Lmi",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$93K–$150K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:27",
-   "url": "https://veritahire.com/j/114307400"
-  },
-  {
-   "title": "Brand Ambassador",
-   "employer": "Mammoth Distribution",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$22.50 - $27.00 / hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:27",
-   "url": "https://veritahire.com/j/114307151"
-  },
-  {
-   "title": "Forward Deployed Product Manager, Manufacturing",
-   "employer": "Glean",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$170K–$280K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114304827"
-  },
-  {
-   "title": "Forward Deployed Product Manager, Life Sciences",
-   "employer": "Glean",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$170K–$280K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114304798"
-  },
-  {
-   "title": "Forward Deployed Product Manager, Healthcare",
-   "employer": "Glean",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$170K–$280K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114304774"
-  },
-  {
-   "title": "Midwest Division Events Associate",
-   "employer": "The Nature Conservancy",
-   "location": "Remote (Remote_WI, WI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$73K–$76K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114302566"
-  },
-  {
-   "title": "Senior Burn Crew Member",
-   "employer": "The Nature Conservancy",
-   "location": "Remote (Remote_PA, PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$24 hourly",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114302470"
-  },
-  {
-   "title": "Midwest Division Donor Events & Engagement Manager",
-   "employer": "The Nature Conservancy",
-   "location": "Remote (Remote_MI, MI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$75K–$86K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114302437"
-  },
-  {
-   "title": "Community & School Leader Marketing Manager",
-   "employer": "ClassDojo",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$90K–$100K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114301141"
-  },
-  {
-   "title": "Senior/Staff Product Manager",
-   "employer": "CivilGrid",
-   "location": "Remote (Boston, MA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$142K–$198K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114300907"
-  },
-  {
-   "title": "Payroll Analyst II, Americas",
-   "employer": "Pinterest",
-   "location": "Remote (IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$82K–$143K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114299851"
-  },
-  {
-   "title": "Data Science Manager II, Search Quality & Intelligence",
-   "employer": "Pinterest",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$165K–$339K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114299829"
-  },
-  {
-   "title": "Data Science Manager II, Content",
-   "employer": "Pinterest",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$165K–$339K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114299801"
-  },
-  {
-   "title": "Member Advocate | Member Service Division | February 2027 - Remote",
-   "employer": "Blue Cross Blue Shield of Massachusetts",
-   "location": "Remote (Hingham, MA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$20.51/hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114298369"
-  },
-  {
-   "title": "VP Account Executive Leasing (Remote)",
-   "employer": "The Bancorp",
-   "location": "Remote (Smithfield, UT)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$100K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114283954"
-  },
-  {
-   "title": "Commercial Insurance Account Executive (Remote)",
-   "employer": "Aon's Reinsurance Solutions",
-   "location": "Remote (VT)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$65K–$94K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:11",
-   "url": "https://veritahire.com/j/114283916"
-  },
-  {
-   "title": "Customer Quality Specialist - Houston Area",
-   "employer": "Alung Technologies",
-   "location": "Remote (TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$52,000-$57,000 annually",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:09",
-   "url": "https://veritahire.com/j/114280295"
-  },
-  {
-   "title": "People Business Partner, Customer Success",
-   "employer": "Harvey",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$132K–$182K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:05",
-   "url": "https://veritahire.com/j/114275219"
-  },
-  {
-   "title": "GTM Product Enablement Manager",
-   "employer": "Harvey",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$180K–$190K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:05",
-   "url": "https://veritahire.com/j/114275206"
-  },
-  {
-   "title": "Field Marketing Coordinator",
-   "employer": "Harvey",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$92K–$126K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:05",
-   "url": "https://veritahire.com/j/114275203"
-  },
-  {
-   "title": "Client Success Representative",
-   "employer": "The Flowery",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$16.00 per hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:03",
-   "url": "https://veritahire.com/j/114273484"
-  },
-  {
-   "title": "Lead Recruiter, GTM",
-   "employer": "Charlie Health",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$121,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114272606"
-  },
-  {
-   "title": "Intern, Advisory",
-   "employer": "Corcentric",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "internship",
-   "pay_as_posted": "$20-22/hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114271717"
-  },
-  {
-   "title": "Consultant, Strategic Sourcing & Advisory",
-   "employer": "Corcentric",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$85,000 - $105,000 annually",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114271701"
-  },
-  {
-   "title": "Senior Manager, Enterprise Systems Engineering - Acquisitions",
-   "employer": "Everpure",
-   "location": "Remote (IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$193K–$260K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114266082"
-  },
-  {
-   "title": "Partner Account Manager, SLED (TOLAM)",
-   "employer": "Everpure",
-   "location": "Remote (TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$151K–$184K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265970"
-  },
-  {
-   "title": "Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
-   "employer": "Everpure",
-   "location": "Remote (UT)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$92K–$112K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265829"
-  },
-  {
-   "title": "Lead Project Manager - Public Sector",
-   "employer": "Celonis",
-   "location": "Remote (DC)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$177K–$200K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265604"
-  },
-  {
-   "title": "Project Manager",
-   "employer": "EnsoData",
-   "location": "Remote (WI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$125K–$135K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265305"
-  },
-  {
-   "title": "Senior Communications Strategist",
-   "employer": "Beyond Petrochemicals",
-   "location": "Remote (TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$115K–$125K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265193"
-  },
-  {
-   "title": "Product Manager - Cyber Security",
-   "employer": "Live Nation",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$144K–$181K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265152"
-  },
-  {
-   "title": "Remote Medical Assistant- Healthguide",
-   "employer": "GuideHealth",
-   "location": "Remote (Chicago, IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$21-$24 per hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265125"
-  },
-  {
-   "title": "Policy Analyst, Cyber Security",
-   "employer": "Live Nation",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$67K–$84K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265113"
-  },
-  {
-   "title": "Senior Director, Vulnerability Management & Penetration Testing",
-   "employer": "Live Nation",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$174K–$218K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:00",
-   "url": "https://veritahire.com/j/114265079"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "employer": "Faro AI Inc",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$170K",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:59",
-   "url": "https://veritahire.com/j/114264088"
-  },
-  {
-   "title": "Head of Product",
-   "employer": "Faro AI Inc",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$275,000-$300,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:59",
-   "url": "https://veritahire.com/j/114264086"
-  },
-  {
-   "title": "Director, Product Management (Authoring)",
-   "employer": "Faro AI Inc",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$200,000-$250,000 per year",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:59",
-   "url": "https://veritahire.com/j/114264081"
-  },
-  {
-   "title": "Quality Assurance Tester (Temporary Assignment)",
-   "employer": "Aretum",
+   "title": "Community Manager - Indigo 19 (Virginia Beach, VA)",
+   "employer": "Greystar",
    "location": "Remote (VA)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$90,000-$100,000 annually",
+   "employment_type": null,
+   "pay_as_posted": "$72K–$75K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:57",
-   "url": "https://veritahire.com/j/114262003"
+   "last_confirmed": "2026-12-05 11:54",
+   "url": "https://veritahire.com/j/114927826"
   },
   {
-   "title": "AI Monitoring Data Quality Analyst",
-   "employer": "Fortress Information Security",
+   "title": "Maintenance Technician - Indigo 19 (Virginia Beach, VA)",
+   "employer": "Greystar",
+   "location": "Remote (VA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$24–$26/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 11:54",
+   "url": "https://veritahire.com/j/114927825"
+  },
+  {
+   "title": "Leasing Professional - Indigo 19 (Virginia Beach, VA)",
+   "employer": "Greystar",
+   "location": "Remote (VA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$20–$22/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 11:54",
+   "url": "https://veritahire.com/j/114927824"
+  },
+  {
+   "title": "Account Executive - MuleSoft (Combatant Commands)",
+   "employer": "Salesforce",
    "location": "Remote (FL)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$46K–$62K",
+   "employment_type": null,
+   "pay_as_posted": "$142K–$189K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114258841"
+   "last_confirmed": "2026-12-05 07:39",
+   "url": "https://veritahire.com/j/114825902"
   },
   {
-   "title": "Multi-family Home Energy Savings - Outreach Manager I",
-   "employer": "Am Conservation",
-   "location": "Remote (Chicago, IL)",
+   "title": "Evaluations Manager",
+   "employer": "Salesforce",
+   "location": "Remote (CA)",
    "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": "$95,000.00 Annually",
+   "employment_type": null,
+   "pay_as_posted": "$117K–$178K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:55",
-   "url": "https://veritahire.com/j/114258674"
+   "last_confirmed": "2026-12-05 07:39",
+   "url": "https://veritahire.com/j/114825886"
+  },
+  {
+   "title": "Technical Architect / Senior Technical Architect - Missionforce",
+   "employer": "Salesforce",
+   "location": "Remote (DC)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$148K–$260K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 07:39",
+   "url": "https://veritahire.com/j/114825851"
+  },
+  {
+   "title": "Lead Outage Services Execution Specialist - Refuel Floor (Remote Eligible, US)",
+   "employer": "GE Vernova",
+   "location": "Remote (Boston, MA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$79K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:16",
+   "url": "https://veritahire.com/j/114773545"
+  },
+  {
+   "title": "Remote Services Specialist",
+   "employer": "Sunrun",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$23.99–$31.99/hr",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:48",
+   "url": "https://veritahire.com/j/114710526"
+  },
+  {
+   "title": "Senior Compliance Engineer (Remote From Anywhere In CO)",
+   "employer": "State of Colorado",
+   "location": "Remote (Fort Collins, CO)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": "$110K–$125K",
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:34",
+   "url": "https://veritahire.com/j/114687233"
   },
   {
    "title": "Mainframe Customer Success Specialist - Remote",
@@ -1532,19 +1873,8 @@
    "employment_type": null,
    "pay_as_posted": "$115K–$191K",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:45",
+   "last_confirmed": "2026-12-06 00:57",
    "url": "https://veritahire.com/j/114527779"
-  },
-  {
-   "title": "Coder IV - Surgical (Remote)",
-   "employer": "Cedars-Sinai",
-   "location": "Remote (Los Angeles, CA)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$007 an hour",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:45",
-   "url": "https://veritahire.com/j/114442934"
   },
   {
    "title": "Project Technician - Remote",
@@ -1554,19 +1884,8 @@
    "employment_type": null,
    "pay_as_posted": "$45.00 - $55.00 Hourly",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:41",
+   "last_confirmed": "2026-12-05 23:54",
    "url": "https://veritahire.com/j/114439638"
-  },
-  {
-   "title": "Applications Support Analyst",
-   "employer": "Sanford Health",
-   "location": "Remote (SD)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$26–$41.50/hr",
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:03",
-   "url": "https://veritahire.com/j/114385350"
   },
   {
    "title": "CDL A Truck Driver",
@@ -1576,41 +1895,580 @@
    "employment_type": null,
    "pay_as_posted": "$29.87/hr",
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:50",
+   "last_confirmed": "2026-12-05 23:02",
    "url": "https://veritahire.com/j/114356799"
   },
   {
-   "title": "Senior Software Engineer, Applications",
-   "employer": "AcuityMD",
+   "title": "Real Estate Inside Sales Advisor - DC/MD/VA",
+   "employer": "Rocket Companies",
+   "location": "Remote (VA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 23:05",
+   "url": "https://veritahire.com/j/115395749"
+  },
+  {
+   "title": "Contract Recruiter",
+   "employer": "AutoNation",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 23:02",
+   "url": "https://veritahire.com/j/115393954"
+  },
+  {
+   "title": "Order Management Unit RN (Remote - Must reside in IL, IN, IA, or WI)",
+   "employer": "Northwestern Medicine",
+   "location": "Remote (IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 22:33",
+   "url": "https://veritahire.com/j/115361918"
+  },
+  {
+   "title": "Account Executive, Commerical",
+   "employer": "Airwallex",
+   "location": "Remote (San Francisco, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:50",
+   "url": "https://veritahire.com/j/115297952"
+  },
+  {
+   "title": "Senior Project Engineer - Automation",
+   "employer": "ABB",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:44",
+   "url": "https://veritahire.com/j/115291336"
+  },
+  {
+   "title": "Principal Product Manager - ClickStack",
+   "employer": "ClickHouse",
+   "location": "Remote (San Francisco, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:38",
+   "url": "https://veritahire.com/j/115285003"
+  },
+  {
+   "title": "Regional Sales Manager",
+   "employer": "HomeXpress Mortgage Corp",
+   "location": "Remote (Tampa, FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:36",
+   "url": "https://veritahire.com/j/115283633"
+  },
+  {
+   "title": "Principal Audio DSP/ML Engineer- Audio Technology",
+   "employer": "Bose",
    "location": "Remote (MA)",
    "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$155K–$230K",
+   "employment_type": "full_time",
+   "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114340036"
+   "last_confirmed": "2026-12-06 01:20",
+   "url": "https://veritahire.com/j/115269795"
   },
   {
-   "title": "Actuarial Data Scientist - Insurance Analytics",
-   "employer": "EPIC Brokers",
-   "location": "Remote (CA)",
+   "title": "Audio AI Research Scientist - Audio Source Separation",
+   "employer": "Bose",
+   "location": "Remote (MA)",
    "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$110K–$150K",
+   "employment_type": "full_time",
+   "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114331731"
+   "last_confirmed": "2026-12-06 01:20",
+   "url": "https://veritahire.com/j/115269648"
   },
   {
-   "title": "Licensed Mental Health Therapist",
-   "employer": "Charlie Health",
+   "title": "Principal DSP Engineer",
+   "employer": "Bose",
+   "location": "Remote (MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 01:20",
+   "url": "https://veritahire.com/j/115269627"
+  },
+  {
+   "title": "AIS Radiologist (Remote)",
+   "employer": "Antech",
+   "location": "Remote (OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:20",
+   "url": "https://veritahire.com/j/115268518"
+  },
+  {
+   "title": "Internal Medicine Consultant (North America Remote)",
+   "employer": "Antech",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:20",
+   "url": "https://veritahire.com/j/115268485"
+  },
+  {
+   "title": "Equipment Account Manager (Pacific Northwest)",
+   "employer": "Antech",
+   "location": "Remote (OR)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:20",
+   "url": "https://veritahire.com/j/115268396"
+  },
+  {
+   "title": "Managed Care Analyst",
+   "employer": "MD Anderson Cancer Center",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 21:07",
+   "url": "https://veritahire.com/j/115260795"
+  },
+  {
+   "title": "Vice President, Growth",
+   "employer": "Firefighters First Credit Union",
+   "location": "Remote (AZ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:50",
+   "url": "https://veritahire.com/j/115242677"
+  },
+  {
+   "title": "Senior Staff Talent Sourcer - G&A",
+   "employer": "Shieldai",
+   "location": "Remote (Dallas, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:45",
+   "url": "https://veritahire.com/j/115230785"
+  },
+  {
+   "title": "Manager, Talent Sourcing",
+   "employer": "Shieldai",
+   "location": "Remote (Seattle, WA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:45",
+   "url": "https://veritahire.com/j/115230780"
+  },
+  {
+   "title": "Account Specialist, Spasticity & Movement Disorder - Pittsburgh South, PA",
+   "employer": "AbbVie",
+   "location": "Remote (Pittsburgh, PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:15",
+   "url": "https://veritahire.com/j/115193166"
+  },
+  {
+   "title": "MSL/Senior MSL, Migraine (Texas)",
+   "employer": "AbbVie",
+   "location": "Remote (Houston, TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:15",
+   "url": "https://veritahire.com/j/115193122"
+  },
+  {
+   "title": "Physician, Radiology, Teleradiology (Nights) - Remote",
+   "employer": "Sutter Health",
+   "location": "Remote (Sacramento, CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 20:14",
+   "url": "https://veritahire.com/j/115192903"
+  },
+  {
+   "title": "IS Business Analyst - Ambulatory",
+   "employer": "Ohiohealth",
+   "location": "Remote (Columbus, OH)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 14:57",
+   "url": "https://veritahire.com/j/115026071"
+  },
+  {
+   "title": "Molecular Science Liaison - Central Florida",
+   "employer": "Caris",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:01",
+   "url": "https://veritahire.com/j/114872968"
+  },
+  {
+   "title": "Oncology Account Executive - Connecticut",
+   "employer": "Caris",
+   "location": "Remote (CT)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 10:01",
+   "url": "https://veritahire.com/j/114872855"
+  },
+  {
+   "title": "Director- US Reimbursement",
+   "employer": "CSL",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:54",
+   "url": "https://veritahire.com/j/114829327"
+  },
+  {
+   "title": "Talent Scout",
+   "employer": "Dungarvin",
+   "location": "Remote (Indianapolis, IN)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:38",
+   "url": "https://veritahire.com/j/114806721"
+  },
+  {
+   "title": "Scheduler",
+   "employer": "Ssm Health",
+   "location": "Remote (WI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:40",
+   "url": "https://veritahire.com/j/114802141"
+  },
+  {
+   "title": "Scheduler I",
+   "employer": "Ssm Health",
+   "location": "Remote (WI)",
+   "remote": true,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:40",
+   "url": "https://veritahire.com/j/114801523"
+  },
+  {
+   "title": "Financial Analyst Senior (S)",
+   "employer": "Ssm Health",
+   "location": "Remote (MO)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:40",
+   "url": "https://veritahire.com/j/114801374"
+  },
+  {
+   "title": "Senior Customer Success Manager II",
+   "employer": "The Nielsen Company",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:32",
+   "url": "https://veritahire.com/j/114788343"
+  },
+  {
+   "title": "Field Sales Representative I - IP&E - Houston",
+   "employer": "Arrow Electronics",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:13",
+   "url": "https://veritahire.com/j/114772775"
+  },
+  {
+   "title": "Field Sales Representative I - IP&E - Austin",
+   "employer": "Arrow Electronics",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:13",
+   "url": "https://veritahire.com/j/114772773"
+  },
+  {
+   "title": "Sales Engineer (Technical Solutions Architect)",
+   "employer": "Arrow Electronics",
    "location": "Remote (NM)",
    "remote": true,
-   "employment_type": null,
-   "pay_as_posted": "$47-$63/hour",
+   "employment_type": "full_time",
+   "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114272610"
+   "last_confirmed": "2026-12-06 03:13",
+   "url": "https://veritahire.com/j/114772767"
+  },
+  {
+   "title": "Senior Software Engineer, Agentic Platform Interfaces - ThousandEyes (Remote)",
+   "employer": "Cisco",
+   "location": "Remote (Boston, MA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:09",
+   "url": "https://veritahire.com/j/114745777"
+  },
+  {
+   "title": "Solutions Engineer, Splunk - Remote",
+   "employer": "Cisco",
+   "location": "Remote (Research Triangle Park, NC)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:09",
+   "url": "https://veritahire.com/j/114745695"
+  },
+  {
+   "title": "Industry Solutions Engineer Telecommunications, Splunk - Remote",
+   "employer": "Cisco",
+   "location": "Remote (Seattle, WA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:09",
+   "url": "https://veritahire.com/j/114745376"
+  },
+  {
+   "title": "Director, Technology - AI Enablement",
+   "employer": "The Home Depot",
+   "location": "Remote (Atlanta, GA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:03",
+   "url": "https://veritahire.com/j/114738575"
+  },
+  {
+   "title": "Occupational Therapist - Home Health Care - City of Detroit",
+   "employer": "Henry Ford Health",
+   "location": "Remote (Detroit, MI)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:03",
+   "url": "https://veritahire.com/j/114727038"
+  },
+  {
+   "title": "Director of Contracts",
+   "employer": "Compqsoft Inc",
+   "location": "Remote (Leesburg, VA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 03:09",
+   "url": "https://veritahire.com/j/114726089"
+  },
+  {
+   "title": "Demand and Supply Management Team Leader (REMOTE)",
+   "employer": "Patheon",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:59",
+   "url": "https://veritahire.com/j/114716768"
+  },
+  {
+   "title": "Scientist III, Field Applications",
+   "employer": "Patheon",
+   "location": "Remote (TX)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:59",
+   "url": "https://veritahire.com/j/114716758"
+  },
+  {
+   "title": "Principal Account Executive, Security Management Senior Account Executive",
+   "employer": "Quest Software",
+   "location": "Remote (NY)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:49",
+   "url": "https://veritahire.com/j/114709303"
+  },
+  {
+   "title": "Inside Sales Executive - Web (Remote in Phoenix, AZ)",
+   "employer": "Waste Management",
+   "location": "Remote (Phoenix, AZ)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:35",
+   "url": "https://veritahire.com/j/114693695"
+  },
+  {
+   "title": "Member of Technical Staff, Agentic AI Architect",
+   "employer": "Micron Technology",
+   "location": "Remote (CO)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 06:22",
+   "url": "https://veritahire.com/j/114685288"
+  },
+  {
+   "title": "Associate Attorney Warranty Litigation",
+   "employer": "Segal Mccambridge",
+   "location": "Remote (IL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114669878"
+  },
+  {
+   "title": "Associate Attorney - Construction Defect - CA",
+   "employer": "Segal Mccambridge",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:24",
+   "url": "https://veritahire.com/j/114669872"
+  },
+  {
+   "title": "Regional Retail Recruiter - Remote",
+   "employer": "Advantage Solutions",
+   "location": "Remote (Saint Louis, MO)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:25",
+   "url": "https://veritahire.com/j/114666836"
+  },
+  {
+   "title": "BIM Designer",
+   "employer": "Hays Electrical Services",
+   "location": "Remote (CA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:28",
+   "url": "https://veritahire.com/j/114658793"
+  },
+  {
+   "title": "Senior Pharmacy Sales Executive",
+   "employer": "CenterWell (Humana)",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:21",
+   "url": "https://veritahire.com/j/114655022"
+  },
+  {
+   "title": "Pharmacy Technician- Call Center",
+   "employer": "Geisinger",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:21",
+   "url": "https://veritahire.com/j/114654646"
+  },
+  {
+   "title": "Director Sales Strategy and Execution, Geisinger Health Plan (Eastern Standard Time Zone resident)",
+   "employer": "Geisinger",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:21",
+   "url": "https://veritahire.com/j/114654642"
+  },
+  {
+   "title": "Actuarial Analyst Associate, Geisinger Health Plan (Eastern Standard Time Zone resident)",
+   "employer": "Geisinger",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:21",
+   "url": "https://veritahire.com/j/114654641"
+  },
+  {
+   "title": "Customer Service Technician",
+   "employer": "Gritter Francona",
+   "location": "Remote",
+   "remote": true,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-06 02:05",
+   "url": "https://veritahire.com/j/114651516"
   },
   {
    "title": "HR Value Realization Analyst",
@@ -1620,7 +2478,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:32",
+   "last_confirmed": "2026-12-06 03:10",
    "url": "https://veritahire.com/j/114601606"
   },
   {
@@ -1631,19 +2489,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:32",
+   "last_confirmed": "2026-12-06 03:10",
    "url": "https://veritahire.com/j/114601072"
-  },
-  {
-   "title": "Business Intelligence Lead - WI Medicaid",
-   "employer": "Humana",
-   "location": "Remote (WI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:32",
-   "url": "https://veritahire.com/j/114600869"
   },
   {
    "title": "Director of Digital Solutions & Analytics",
@@ -1653,7 +2500,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:13",
+   "last_confirmed": "2026-12-06 01:24",
    "url": "https://veritahire.com/j/114568318"
   },
   {
@@ -1664,7 +2511,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:12",
+   "last_confirmed": "2026-12-06 01:24",
    "url": "https://veritahire.com/j/114567084"
   },
   {
@@ -1675,7 +2522,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:11",
+   "last_confirmed": "2026-12-06 03:03",
    "url": "https://veritahire.com/j/114565882"
   },
   {
@@ -1686,7 +2533,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:11",
+   "last_confirmed": "2026-12-06 03:03",
    "url": "https://veritahire.com/j/114565870"
   },
   {
@@ -1697,7 +2544,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:08",
+   "last_confirmed": "2026-12-06 01:13",
    "url": "https://veritahire.com/j/114558612"
   },
   {
@@ -1708,7 +2555,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:07",
+   "last_confirmed": "2026-12-06 01:13",
    "url": "https://veritahire.com/j/114556747"
   },
   {
@@ -1719,7 +2566,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:06",
+   "last_confirmed": "2026-12-06 01:15",
    "url": "https://veritahire.com/j/114553314"
   },
   {
@@ -1730,7 +2577,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:06",
+   "last_confirmed": "2026-12-06 01:15",
    "url": "https://veritahire.com/j/114553246"
   },
   {
@@ -1741,7 +2588,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:05",
+   "last_confirmed": "2026-12-06 01:15",
    "url": "https://veritahire.com/j/114553074"
   },
   {
@@ -1752,19 +2599,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:00",
+   "last_confirmed": "2026-12-06 01:15",
    "url": "https://veritahire.com/j/114549587"
-  },
-  {
-   "title": "Director- US Reimbursement",
-   "employer": "CSL",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:00",
-   "url": "https://veritahire.com/j/114549516"
   },
   {
    "title": "Regional Account Manager - Fire Apparatus",
@@ -1774,7 +2610,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:00",
+   "last_confirmed": "2026-12-06 01:11",
    "url": "https://veritahire.com/j/114549230"
   },
   {
@@ -1785,7 +2621,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:55",
+   "last_confirmed": "2026-12-06 01:05",
    "url": "https://veritahire.com/j/114544437"
   },
   {
@@ -1796,7 +2632,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:43",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523727"
   },
   {
@@ -1807,7 +2643,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:43",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523698"
   },
   {
@@ -1818,7 +2654,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:43",
+   "last_confirmed": "2026-12-06 00:53",
    "url": "https://veritahire.com/j/114523693"
   },
   {
@@ -1829,7 +2665,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:41",
+   "last_confirmed": "2026-12-06 00:52",
    "url": "https://veritahire.com/j/114522073"
   },
   {
@@ -1840,7 +2676,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-05 22:31",
    "url": "https://veritahire.com/j/114503565"
   },
   {
@@ -1851,7 +2687,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-05 22:31",
    "url": "https://veritahire.com/j/114503563"
   },
   {
@@ -1862,7 +2698,7 @@
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:29",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114501461"
   },
   {
@@ -1873,7 +2709,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:24",
+   "last_confirmed": "2026-12-06 00:31",
    "url": "https://veritahire.com/j/114491254"
   },
   {
@@ -1884,7 +2720,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:24",
+   "last_confirmed": "2026-12-06 00:31",
    "url": "https://veritahire.com/j/114491251"
   },
   {
@@ -1895,7 +2731,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:24",
+   "last_confirmed": "2026-12-06 00:31",
    "url": "https://veritahire.com/j/114491249"
   },
   {
@@ -1906,7 +2742,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:15",
+   "last_confirmed": "2026-12-06 00:24",
    "url": "https://veritahire.com/j/114477483"
   },
   {
@@ -1917,7 +2753,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:10",
+   "last_confirmed": "2026-12-06 00:21",
    "url": "https://veritahire.com/j/114472236"
   },
   {
@@ -1928,30 +2764,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:04",
+   "last_confirmed": "2026-12-06 00:14",
    "url": "https://veritahire.com/j/114466483"
-  },
-  {
-   "title": "Operations Analyst",
-   "employer": "PNC Bank",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:57",
-   "url": "https://veritahire.com/j/114456516"
-  },
-  {
-   "title": "Institutional Trust Officer II",
-   "employer": "PNC Bank",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:57",
-   "url": "https://veritahire.com/j/114456350"
   },
   {
    "title": "Field Service Technician - Charlottesville, Virginia",
@@ -1961,7 +2775,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:59",
    "url": "https://veritahire.com/j/114446858"
   },
   {
@@ -1972,7 +2786,7 @@
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:48",
+   "last_confirmed": "2026-12-05 23:59",
    "url": "https://veritahire.com/j/114446849"
   },
   {
@@ -1983,7 +2797,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:47",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114444743"
   },
   {
@@ -1994,7 +2808,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:46",
+   "last_confirmed": "2026-12-05 23:56",
    "url": "https://veritahire.com/j/114444291"
   },
   {
@@ -2005,7 +2819,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:45",
+   "last_confirmed": "2026-12-06 03:27",
    "url": "https://veritahire.com/j/114442844"
   },
   {
@@ -2016,7 +2830,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:44",
+   "last_confirmed": "2026-12-05 23:53",
    "url": "https://veritahire.com/j/114442520"
   },
   {
@@ -2027,7 +2841,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:41",
+   "last_confirmed": "2026-12-05 23:53",
    "url": "https://veritahire.com/j/114439360"
   },
   {
@@ -2038,7 +2852,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:40",
+   "last_confirmed": "2026-12-05 23:53",
    "url": "https://veritahire.com/j/114438938"
   },
   {
@@ -2049,7 +2863,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:40",
+   "last_confirmed": "2026-12-05 23:53",
    "url": "https://veritahire.com/j/114438690"
   },
   {
@@ -2060,7 +2874,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:38",
+   "last_confirmed": "2026-12-05 23:54",
    "url": "https://veritahire.com/j/114434341"
   },
   {
@@ -2071,7 +2885,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:34",
+   "last_confirmed": "2026-12-05 23:42",
    "url": "https://veritahire.com/j/114431608"
   },
   {
@@ -2082,7 +2896,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:34",
+   "last_confirmed": "2026-12-05 23:42",
    "url": "https://veritahire.com/j/114431579"
   },
   {
@@ -2093,7 +2907,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:34",
+   "last_confirmed": "2026-12-05 23:42",
    "url": "https://veritahire.com/j/114431523"
   },
   {
@@ -2104,7 +2918,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:26",
+   "last_confirmed": "2026-12-05 23:36",
    "url": "https://veritahire.com/j/114423318"
   },
   {
@@ -2115,7 +2929,7 @@
    "employment_type": "contract",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:26",
+   "last_confirmed": "2026-12-05 23:36",
    "url": "https://veritahire.com/j/114422411"
   },
   {
@@ -2126,7 +2940,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:25",
+   "last_confirmed": "2026-12-05 23:31",
    "url": "https://veritahire.com/j/114421344"
   },
   {
@@ -2137,7 +2951,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:22",
+   "last_confirmed": "2026-12-05 23:30",
    "url": "https://veritahire.com/j/114416433"
   },
   {
@@ -2148,7 +2962,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:16",
+   "last_confirmed": "2026-12-05 23:26",
    "url": "https://veritahire.com/j/114404417"
   },
   {
@@ -2159,7 +2973,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:16",
+   "last_confirmed": "2026-12-05 23:26",
    "url": "https://veritahire.com/j/114404415"
   },
   {
@@ -2170,7 +2984,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:14",
+   "last_confirmed": "2026-12-05 23:22",
    "url": "https://veritahire.com/j/114403010"
   },
   {
@@ -2181,7 +2995,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:13",
+   "last_confirmed": "2026-12-05 23:24",
    "url": "https://veritahire.com/j/114401345"
   },
   {
@@ -2192,7 +3006,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:12",
+   "last_confirmed": "2026-12-05 23:23",
    "url": "https://veritahire.com/j/114400223"
   },
   {
@@ -2203,7 +3017,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:11",
+   "last_confirmed": "2026-12-05 23:22",
    "url": "https://veritahire.com/j/114398348"
   },
   {
@@ -2214,7 +3028,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:06",
+   "last_confirmed": "2026-12-05 23:19",
    "url": "https://veritahire.com/j/114389512"
   },
   {
@@ -2225,7 +3039,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:06",
+   "last_confirmed": "2026-12-05 23:19",
    "url": "https://veritahire.com/j/114389507"
   },
   {
@@ -2236,7 +3050,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:06",
+   "last_confirmed": "2026-12-05 23:19",
    "url": "https://veritahire.com/j/114389504"
   },
   {
@@ -2247,7 +3061,7 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:00",
+   "last_confirmed": "2026-12-05 23:13",
    "url": "https://veritahire.com/j/114381596"
   },
   {
@@ -2258,19 +3072,8 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:52",
+   "last_confirmed": "2026-12-05 23:04",
    "url": "https://veritahire.com/j/114360824"
-  },
-  {
-   "title": "Contract Recruiter",
-   "employer": "AutoNation",
-   "location": "Remote (NV)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:51",
-   "url": "https://veritahire.com/j/114359207"
   },
   {
    "title": "Mobility Operations , Senior Analyst (Remote)",
@@ -2280,800 +3083,63 @@
    "employment_type": "full_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:54",
+   "last_confirmed": "2026-12-06 04:46",
    "url": "https://veritahire.com/j/114359097"
   },
   {
-   "title": "Senior Customer Success Manager",
-   "employer": "Front",
-   "location": "Remote (Chicago, IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:49",
-   "url": "https://veritahire.com/j/114356161"
-  },
-  {
-   "title": "Equipment Quality Program Manager: Price, UT",
-   "employer": "QTS",
-   "location": "Remote (UT)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:48",
-   "url": "https://veritahire.com/j/114353607"
-  },
-  {
-   "title": "MedTech Clinical Product Support Hotline / Wound Care Nationwide - Remote",
-   "employer": "IQVIA",
-   "location": "Remote (Sioux Falls, SD)",
-   "remote": true,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349599"
-  },
-  {
-   "title": "Associate Project Manager, Device Logistics (Remote)",
-   "employer": "IQVIA",
-   "location": "Remote (Durham, NC)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349518"
-  },
-  {
-   "title": "Field Account Representative (USABlueBook) Miami",
-   "employer": "HD Supply",
+   "title": "Sales Enablement and Communication Coordinator",
+   "employer": "Greenway Waste & Recycling®",
    "location": "Remote (FL)",
    "remote": true,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349468"
+   "last_confirmed": "2026-12-06 03:50",
+   "url": "https://veritahire.com/j/114830620"
   },
   {
-   "title": "Field Account Representative (USABlueBook) Jacksonville",
-   "employer": "HD Supply",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349438"
-  },
-  {
-   "title": "Remote Medical Scribe Float",
-   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
-   "location": "Remote (Work at Home, MI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349376"
-  },
-  {
-   "title": "Utilization Management Nurse Consultant",
-   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
-   "location": "Remote (Work at Home, NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349373"
-  },
-  {
-   "title": "Field Account Representative (Multifamily) - York, Lancaster, & Harrisburg, PA",
-   "employer": "HD Supply",
-   "location": "Remote (PA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114349359"
-  },
-  {
-   "title": "Shift Supervisor",
-   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
-   "location": "Remote (Work at Home, IN)",
-   "remote": true,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114348818"
-  },
-  {
-   "title": "Channel Solutions Engineer",
-   "employer": "Zello",
-   "location": "Remote (Austin, TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:46",
-   "url": "https://veritahire.com/j/114347439"
-  },
-  {
-   "title": "Head of RevOps",
-   "employer": "Clay Labs",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114346683"
-  },
-  {
-   "title": "Real Estate Inside Sales Advisor - DC/MD/VA",
-   "employer": "Rocket Companies",
-   "location": "Remote (VA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114346511"
-  },
-  {
-   "title": "Senior Product Manager, Next Best Action",
-   "employer": "Rocket Companies",
-   "location": "Remote (MI)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114345918"
-  },
-  {
-   "title": "Implementation Specialist, Enterprise",
-   "employer": "Allocate",
-   "location": "Remote (Palo Alto, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:45",
-   "url": "https://veritahire.com/j/114344978"
-  },
-  {
-   "title": "Senior Analyst, Product & Technology",
-   "employer": "Cohere",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344493"
-  },
-  {
-   "title": "Director, AI Products",
-   "employer": "Veho",
-   "location": "Remote (New York City, NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114344439"
-  },
-  {
-   "title": "Sales Manager",
-   "employer": "Access Destination Services",
-   "location": "Remote (Denver, CO)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114343599"
-  },
-  {
-   "title": "Senior Creative Associate",
-   "employer": "Access Destination Services",
-   "location": "Remote (San Diego, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:44",
-   "url": "https://veritahire.com/j/114343589"
-  },
-  {
-   "title": "Marketing Analytics Manager",
-   "employer": "Amplitude",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114341285"
-  },
-  {
-   "title": "Staff Software Engineer - iOS SDK",
-   "employer": "Amplitude",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114341236"
-  },
-  {
-   "title": "Brand designer",
-   "employer": "Watershed",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114340665"
-  },
-  {
-   "title": "Design Communications Editor",
-   "employer": "Perplexity",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114340086"
-  },
-  {
-   "title": "Member of Technical Staff (Software Engineer, Privacy)",
-   "employer": "Perplexity",
-   "location": "Remote (CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114340084"
-  },
-  {
-   "title": "Inside Sales Representative",
-   "employer": "Benchling",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339773"
-  },
-  {
-   "title": "Product Support Analyst",
-   "employer": "Benchling",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339767"
-  },
-  {
-   "title": "Head of Commercial - North America",
-   "employer": "billups",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114339121"
-  },
-  {
-   "title": "Senior Security Engineer",
-   "employer": "Ontra",
-   "location": "Remote (Concord, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114334413"
-  },
-  {
-   "title": "Media Buyer",
-   "employer": "Centerfield",
-   "location": "Remote (Los Angeles, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114334200"
-  },
-  {
-   "title": "Scheduling Coordinator (Spanish Fluency Required)",
-   "employer": "Indigo",
-   "location": "Remote (San Mateo, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114333871"
-  },
-  {
-   "title": "Success Analytics Engineer",
-   "employer": "Coderabbit",
-   "location": "Remote (MA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114333840"
-  },
-  {
-   "title": "Commercial Customer Success Manager",
-   "employer": "Coderabbit",
-   "location": "Remote (MA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:38",
-   "url": "https://veritahire.com/j/114333836"
-  },
-  {
-   "title": "Paralegal, Corporate & Compliance",
-   "employer": "Curri",
-   "location": "Remote (ventura, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333505"
-  },
-  {
-   "title": "Manufacturing Engineer",
-   "employer": "Turner Townsend",
-   "location": "Remote (Dallas, TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333451"
-  },
-  {
-   "title": "Controller",
-   "employer": "Tessera Labs",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333147"
-  },
-  {
-   "title": "Head of Strategic Finance",
-   "employer": "Tessera Labs",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333141"
-  },
-  {
-   "title": "Deployment Strategist",
-   "employer": "Tessera Labs",
-   "location": "Remote (New York City, NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:37",
-   "url": "https://veritahire.com/j/114333122"
-  },
-  {
-   "title": "Systems Engineer, Fleet Infrastructure",
-   "employer": "Baseten",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114331809"
-  },
-  {
-   "title": "Fleet Operations Engineer",
-   "employer": "Baseten",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114331806"
-  },
-  {
-   "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
-   "employer": "Baseten",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:36",
-   "url": "https://veritahire.com/j/114331800"
-  },
-  {
-   "title": "Lead Product Operations Manager, Intake & AI Tooling",
-   "employer": "Spring Health",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:32",
-   "url": "https://veritahire.com/j/114325156"
-  },
-  {
-   "title": "Senior Product Operations Manager, Launch Readiness & Metrics",
-   "employer": "Spring Health",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:32",
-   "url": "https://veritahire.com/j/114325137"
-  },
-  {
-   "title": "Strategic Customer Success Manager, Payer",
-   "employer": "Spring Health",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:32",
-   "url": "https://veritahire.com/j/114325120"
-  },
-  {
-   "title": "Clinical Project Manager",
-   "employer": "Alliance Clinical Network",
-   "location": "Remote (GA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:32",
-   "url": "https://veritahire.com/j/114324560"
-  },
-  {
-   "title": "Data Scientist",
-   "employer": "Clearone Advantage",
-   "location": "Remote (AZ)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:28",
-   "url": "https://veritahire.com/j/114312479"
-  },
-  {
-   "title": "Staff Security Engineer",
-   "employer": "Bedrock Robotics Inc",
-   "location": "Remote (New York City, NY)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114305089"
-  },
-  {
-   "title": "Coding Quality Auditor and Specialist, HB Coding, Full-time, Days (Remote - Must reside in IL, IN, IA, MO, or WI)",
-   "employer": "Northwestern Medicine",
-   "location": "Remote (IL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:26",
-   "url": "https://veritahire.com/j/114303962"
-  },
-  {
-   "title": "Director, Red Team - Penetration Testing",
-   "employer": "Gen Digital Inc",
-   "location": "Remote (AZ)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114300396"
-  },
-  {
-   "title": "Lead Machine Learning Engineer, Real-Time Bidding",
-   "employer": "Gen Digital Inc",
-   "location": "Remote (AZ)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114300381"
-  },
-  {
-   "title": "Senior Principal Machine Learning Engineer, Click Yield Optimization",
-   "employer": "Gen Digital Inc",
-   "location": "Remote (AZ)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:25",
-   "url": "https://veritahire.com/j/114300368"
-  },
-  {
-   "title": "Mental Health Counselor - Remote",
-   "employer": "Acadia Healthcare",
-   "location": "Remote (Wausau, WI)",
-   "remote": true,
-   "employment_type": "part_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:23",
-   "url": "https://veritahire.com/j/114292968"
-  },
-  {
-   "title": "Sr Supply Planner (Remote)",
-   "employer": "Afl",
-   "location": "Remote (Austin, TX)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114284814"
-  },
-  {
-   "title": "Remote Optometrist",
-   "employer": "National Vision1",
-   "location": "Remote (Roseville, MN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114284235"
-  },
-  {
-   "title": "Staff Technical Program Manager, AI/ML",
-   "employer": "Snowflake",
-   "location": "Remote (Menlo Park, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114283949"
-  },
-  {
-   "title": "AI Deployment Strategist",
-   "employer": "Snowflake",
-   "location": "Remote (Menlo Park, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114283924"
-  },
-  {
-   "title": "IT Recruiter",
-   "employer": "Qode",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:17",
-   "url": "https://veritahire.com/j/114283708"
-  },
-  {
-   "title": "Specialist, TA Operations",
-   "employer": "Renuity",
-   "location": "Remote (Charlotte, NC)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:05",
-   "url": "https://veritahire.com/j/114276888"
-  },
-  {
-   "title": "Senior Content Writer",
-   "employer": "Resultant",
-   "location": "Remote (Indianapolis, IN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114272792"
-  },
-  {
-   "title": "Sales Development Representative",
-   "employer": "Resultant",
-   "location": "Remote (Indianapolis, IN)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114272787"
-  },
-  {
-   "title": "Lead Generation Specialist",
-   "employer": "Health Evolution",
+   "title": "Data Processing Programmer",
+   "employer": "Kp LLC",
    "location": "Remote (WA)",
    "remote": true,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:01",
-   "url": "https://veritahire.com/j/114269286"
+   "last_confirmed": "2026-12-06 03:50",
+   "url": "https://veritahire.com/j/114830569"
   },
   {
-   "title": "Senior Director, Commercial Strategy",
-   "employer": "Inovalon",
-   "location": "Remote (Bowie, MD)",
+   "title": "VMI Administrator - VMI Solutions",
+   "employer": "Edge Construction Supply, Inc.",
+   "location": "Remote (East Hartford, CT)",
    "remote": true,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:59",
-   "url": "https://veritahire.com/j/114263793"
+   "last_confirmed": "2026-12-06 03:32",
+   "url": "https://veritahire.com/j/114788873"
   },
   {
-   "title": "Collaborative Physician - Mississippi",
-   "employer": "Advantmed",
-   "location": "Remote (MS)",
-   "remote": true,
-   "employment_type": "contract",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:58",
-   "url": "https://veritahire.com/j/114263473"
-  },
-  {
-   "title": "Software Engineer",
-   "employer": "BHG Financial",
-   "location": "Remote (FL)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:58",
-   "url": "https://veritahire.com/j/114263242"
-  },
-  {
-   "title": "Program Manager",
-   "employer": "Fieldguide",
-   "location": "Remote (San Francisco, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114259847"
-  },
-  {
-   "title": "Forward Deployed Engineer (Idaho)",
-   "employer": "First Resonance",
-   "location": "Remote (Idaho Falls, ID)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114259796"
-  },
-  {
-   "title": "Forward Deployed Engineer (D.C. / East Coast)",
-   "employer": "First Resonance",
-   "location": "Remote (DC)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114259791"
-  },
-  {
-   "title": "Vendor Relations Specialist - Remote",
-   "employer": "Bridgecrest",
-   "location": "Remote (Mesa, AZ)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114259390"
-  },
-  {
-   "title": "Customer Onboarding Manager",
-   "employer": "Mitti",
+   "title": "ERS-Project Manager - Remote",
+   "employer": "Vertiv",
    "location": "Remote (Kansas City, MO)",
    "remote": true,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:56",
-   "url": "https://veritahire.com/j/114259222"
+   "last_confirmed": "2026-12-06 03:32",
+   "url": "https://veritahire.com/j/114788329"
   },
   {
-   "title": "Technical Service Representative - CSFI - Columbus, OH",
-   "employer": "Carlisle Construction Materials",
-   "location": "Remote (Columbus, OH)",
+   "title": "Buyer",
+   "employer": "Heartland Business Systems",
+   "location": "Remote (WI)",
    "remote": true,
-   "employment_type": "full_time",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:53",
-   "url": "https://veritahire.com/j/114253898"
-  },
-  {
-   "title": "Technical Sales Representative - Southern California - CSFI",
-   "employer": "Carlisle Construction Materials",
-   "location": "Remote (Ontario, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:53",
-   "url": "https://veritahire.com/j/114253894"
-  },
-  {
-   "title": "Technical Service Representative - West",
-   "employer": "Carlisle Construction Materials",
-   "location": "Remote (Los Angeles, CA)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:53",
-   "url": "https://veritahire.com/j/114253892"
-  },
-  {
-   "title": "Regional Sales Manager - East",
-   "employer": "Coleto Brands",
-   "location": "Remote (Greenville, SC)",
-   "remote": true,
-   "employment_type": "full_time",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 01:53",
-   "url": "https://veritahire.com/j/114253422"
+   "last_confirmed": "2026-12-06 02:49",
+   "url": "https://veritahire.com/j/114710500"
   },
   {
    "title": "Systems Analyst",
@@ -3083,7 +3149,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:36",
+   "last_confirmed": "2026-12-06 01:47",
    "url": "https://veritahire.com/j/114607402"
   },
   {
@@ -3094,7 +3160,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:31",
+   "last_confirmed": "2026-12-06 01:47",
    "url": "https://veritahire.com/j/114598494"
   },
   {
@@ -3105,7 +3171,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 05:08",
+   "last_confirmed": "2026-12-06 01:13",
    "url": "https://veritahire.com/j/114558463"
   },
   {
@@ -3116,7 +3182,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:58",
+   "last_confirmed": "2026-12-06 01:07",
    "url": "https://veritahire.com/j/114547361"
   },
   {
@@ -3127,7 +3193,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:53",
+   "last_confirmed": "2026-12-06 01:02",
    "url": "https://veritahire.com/j/114542302"
   },
   {
@@ -3138,7 +3204,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:53",
+   "last_confirmed": "2026-12-06 01:02",
    "url": "https://veritahire.com/j/114542295"
   },
   {
@@ -3149,7 +3215,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:53",
+   "last_confirmed": "2026-12-06 01:02",
    "url": "https://veritahire.com/j/114542045"
   },
   {
@@ -3160,7 +3226,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:36",
+   "last_confirmed": "2026-12-06 00:41",
    "url": "https://veritahire.com/j/114514257"
   },
   {
@@ -3171,7 +3237,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:30",
+   "last_confirmed": "2026-12-06 00:39",
    "url": "https://veritahire.com/j/114503250"
   },
   {
@@ -3182,7 +3248,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 04:12",
+   "last_confirmed": "2026-12-06 00:26",
    "url": "https://veritahire.com/j/114474590"
   },
   {
@@ -3193,8 +3259,19 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:51",
+   "last_confirmed": "2026-12-05 23:58",
    "url": "https://veritahire.com/j/114450582"
+  },
+  {
+   "title": "Coder IV - Surgical (Remote)",
+   "employer": "Cedars-Sinai",
+   "location": "Remote (Los Angeles, CA)",
+   "remote": true,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-05",
+   "last_confirmed": "2026-12-05 23:54",
+   "url": "https://veritahire.com/j/114442934"
   },
   {
    "title": "Merchandising Analyst - Remote",
@@ -3204,19 +3281,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:13",
+   "last_confirmed": "2026-12-05 23:22",
    "url": "https://veritahire.com/j/114401626"
-  },
-  {
-   "title": "Manager, Dietitian - Long Term Care - Eastern Iowa",
-   "employer": "Sanford Health",
-   "location": "Remote (IA)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:03",
-   "url": "https://veritahire.com/j/114385551"
   },
   {
    "title": "Remote Clinical Manager - RN - Home Health",
@@ -3226,7 +3292,7 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 03:02",
+   "last_confirmed": "2026-12-05 23:08",
    "url": "https://veritahire.com/j/114383288"
   },
   {
@@ -3237,74 +3303,8 @@
    "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:53",
+   "last_confirmed": "2026-12-05 23:06",
    "url": "https://veritahire.com/j/114363319"
-  },
-  {
-   "title": "Project Engineer (BIM Specialist)",
-   "employer": "QTS",
-   "location": "Remote (TX)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:48",
-   "url": "https://veritahire.com/j/114353239"
-  },
-  {
-   "title": "Student Assistant - Clean Energy Policy Fellow - Remote",
-   "employer": "Union Well Inc.",
-   "location": "Remote (Sacramento, CA)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:42",
-   "url": "https://veritahire.com/j/114341523"
-  },
-  {
-   "title": "Product Manager, Forward Deployed Engineering (FDE)",
-   "employer": "AcuityMD",
-   "location": "Remote (MA)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:41",
-   "url": "https://veritahire.com/j/114340029"
-  },
-  {
-   "title": "Enterprise Account Executive- Chicago (Remote)",
-   "employer": "Unframe",
-   "location": "Remote (Chicago, IL)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:40",
-   "url": "https://veritahire.com/j/114338646"
-  },
-  {
-   "title": "Senior Director, Hardware",
-   "employer": "SonicWall",
-   "location": "Remote",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:27",
-   "url": "https://veritahire.com/j/114308455"
-  },
-  {
-   "title": "Implementation Specialist",
-   "employer": "BusRight",
-   "location": "Remote (NY)",
-   "remote": true,
-   "employment_type": null,
-   "pay_as_posted": null,
-   "first_seen": "2026-12-05",
-   "last_confirmed": "2026-12-05 02:02",
-   "url": "https://veritahire.com/j/114271952"
   }
  ]
 }
