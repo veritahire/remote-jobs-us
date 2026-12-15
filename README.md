@@ -17,16 +17,67 @@ around 2.9 million live jobs free at [veritahire.com](https://veritahire.com/sea
 Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritahire/us-entry-level-jobs) · [US Internships and Co-ops](https://github.com/veritahire/us-internships) · [US Nursing Jobs (RN, LPN/LVN, NP, CNA)](https://github.com/veritahire/nursing-jobs-us) · [US Jobs That Post Their Pay](https://github.com/veritahire/jobs-with-pay-us)
 
 <!-- jobs:start -->
-**300 jobs**, updated 2026-12-13. Every one was confirmed on the employer's own career site in the last 3 days.
+**300 jobs**, updated 2026-12-14. Every one was confirmed on the employer's own career site in the last 3 days.
 
 | Role | Employer | Location | Pay (as posted) | Type | Posted | |
 |---|---|---|---|---|---|---|
+| Cyber Risk Analyst III (Remote) | First Citizens Bank | Remote (Raleigh, NC) | $143K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128341643) |
+| STAGES Teacher of the Deaf/Hard of Hearing (Contractor) | Stride | Remote (KS) | $15.17 - $75.00 per hour | Contract | 2026-12-14 | [View](https://veritahire.com/j/128334380) |
+| Lead Sales Consultant | Kellyconnect / Contact Center Solutions | Remote (TX) | $120K–$160K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128146800) |
+| Senior Enterprise Account Executive | Kellyconnect / Contact Center Solutions | Remote (NJ) | $74K–$98K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128146790) |
+| Corporate - Accountant | Transforming Age | Remote (WA) | $60K–$68K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128137932) |
+| Assistant General Superintendent (Foundations) | Veit | Remote (ND) | $90K–$135K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128088410) |
+| Licensed Clinical Educator | Geode Health | Remote (TX) | $110K–$125K | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128086094) |
+| Billing Associate Specialist | Ensemble Health Partners | Remote (OH) | $17.00-$18.65/hr | - | 2026-12-14 | [View](https://veritahire.com/j/128338098) |
+| Data Engineer | Blueprint Technologies | Remote (DC) | $38.46–$40.38/hr | - | 2026-12-14 | [View](https://veritahire.com/j/128183898) |
+| Business Development Specialist - EST/CST | Amplity Health | Remote (PA) | - | Full-time | 2026-12-14 | [View](https://veritahire.com/j/128122604) |
+| Incident Response Senior Consultant | CrowdStrike | Remote (WA) | - | - | 2026-12-14 | [View](https://veritahire.com/j/128193810) |
+| Incident Response Consultant (Remote, AUS) | CrowdStrike | Remote (WA) | - | - | 2026-12-14 | [View](https://veritahire.com/j/128193809) |
+| Analyst, Falcon Complete (Remote, AUS) | CrowdStrike | Remote (WA) | - | - | 2026-12-14 | [View](https://veritahire.com/j/128193807) |
+| Inside Sales Representative - EST/CST | Amplity Health | Remote (AR) | - | - | 2026-12-14 | [View](https://veritahire.com/j/128122609) |
+| Underwriting Team Lead | CRC | Remote (CA) | $70K–$120K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/128052881) |
+| Inside Underwriter | CRC | Remote (CA) | $60K–$90K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/128052879) |
+| Marketing Director-Industries & Special Practices | Berkeley Research Group LLC | Remote (NY) | $190K–$250K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127952029) |
+| Regional Business Manager (Turf Equipment & Irrigation) LAC - The Toro Company (Remote) | Toro | Remote (AZ) | $128K–$172K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127944819) |
+| District Sales Manager (Speciality Construction) - The Toro Company | Toro | Remote (OR) | $84K–$112K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127944672) |
+| 2027 Summer Internship Program - CareSource Military and Veterans Intern | CareSource | Remote (GA) | $41K–$66K | Internship | 2026-12-13 | [View](https://veritahire.com/j/127929706) |
+| Dealer Commercial Services Senior Relationship Manager - Texas | Amherst Pierpont Securities LLC | Remote (TX) | $124K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127922598) |
+| Syndication Underwriter - Dealer Commercial Services | Amherst Pierpont Securities LLC | Remote (WI) | $66K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127922261) |
+| Commercial Appraisal Reviewer | Amherst Pierpont Securities LLC | Remote (PA) | $79K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127921989) |
+| Director / Senior Director, Product (Manufacturer Programs) | Prescryptive | Remote (AL) | $170K–$245K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127877094) |
+| Jr. Talent Acquisition Specialist | Audacy | Remote (WA) | $55K–$60K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127855849) |
+| Business Consultant - Electronic Payments (Remote) | First Citizens Bank | Remote (Raleigh, NC) | $118K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127466049) |
+| Senior AI Systems Engineer - C++ / Applied AI | Adobe | Remote (CA) | $159K–$302K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127448510) |
+| Global Alliance Director, AWS | Adobe | Remote (CA) | $256,900 - $414,800 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127448292) |
+| Global Alliance Manager, PwC | Adobe | Remote (CT) | $219,500 - $351,300 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127448289) |
+| Data Center Project Manager | Carrier | Remote (FL) | $96,000.00 - $192,000.00 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127347194) |
+| Sr Staff Site Reliability Engineer | Archer | Remote (CA) | $207K–$259K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127326777) |
+| Software Developer - REMOTE | ELITEBRAIN | Remote (Pembroke Pines, FL) | $65–$120/hr | Contract | 2026-12-13 | [View](https://veritahire.com/j/127011952) |
+| Senior DevOps Engineer, Applications | WME (William Morris Endeavor) | Remote (NY) | $131,250 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126812310) |
+| Staff Software Engineer | WME (William Morris Endeavor) | Remote (NV) | $176,250 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126812285) |
+| Consolidation & Reporting Accountant | WME (William Morris Endeavor) | Remote (OH) | $63,750 annually | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126812258) |
 | Strategic Advisor - Corporate Development | NC Health Affiliates LLC DBA Blue Cross NC | Remote (AL) | $74K–$118K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126671716) |
 | Principal Application Security Engineer - AI & Agentic Systems | CVS Health | Remote (NY) | $144K–$288K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126643069) |
 | Manager, Network Management (National Health Systems) | CVS Health | Remote (DE) | $54K–$159K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126643068) |
 | Senior Software Development Engineer | CVS Health | Remote (DE) | $83K–$222K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126642965) |
 | SOC Chief | Everforth ECS | Remote (Work from home, VA) | $145K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126626368) |
 | Everpro - Joist Activation & Payments Specialist (Remote, US) | Evercommerce | Remote (Denver, CO) | $55K–$65K | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126514057) |
+| Oncology Account Executive - Baton Rouge | Caris | Remote (LA) | $125K–$165K | - | 2026-12-13 | [View](https://veritahire.com/j/127952436) |
+| Clinical Care Manager -RN - Cambridge, MA | CareSource | Remote (MA) | $90K–$120K | - | 2026-12-13 | [View](https://veritahire.com/j/127929709) |
+| Senior Underwriter - Casualty Programs | CRC | Remote (TX) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/128052875) |
+| Mechanical Claims Adjuster (Remote) | DriveTime | Remote (NC) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/128015459) |
+| Security Governance & Compliance Manager - Remote | Cisco | Remote (Fulton, MD) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127764489) |
+| Account Executive - Minnesota/Wisconsin - ThousandEyes (Remote) | Cisco | Remote (Chicago, IL) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127764409) |
+| Security Engineer (Remote) 2032162 | Cisco | Remote (Research Triangle Park, NC) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127764401) |
+| ServiceNow IRM Delivery Lead (Remote) | Avid Technical Resources | Remote (CA) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/127539456) |
+| Clinical Intake Specialist LPN | The Columbus Organization | Remote (GA) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126952215) |
+| GA Support Coordinator | The Columbus Organization | Remote (GA) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126952212) |
+| Intensive Support Coordinator | The Columbus Organization | Remote (GA) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126952208) |
+| FSP Associate Manager Clinical Operations | Thermo Fisher Scientific | Remote (NC) | - | Full-time | 2026-12-13 | [View](https://veritahire.com/j/126442639) |
+| Oncology Case Manager - Pacific Northwest | Caris | Remote (UT) | - | - | 2026-12-13 | [View](https://veritahire.com/j/127952454) |
+| On-Site Promotional Team | Audacy | Remote (MO) | - | - | 2026-12-13 | [View](https://veritahire.com/j/127855880) |
+| Senior Workers Compensation Claims Examiner | Auris Partners, LLC | Remote (NC) | - | - | 2026-12-13 | [View](https://veritahire.com/j/127454221) |
+| Health Information Specialist I | Datavant | Remote (WA) | - | - | 2026-12-13 | [View](https://veritahire.com/j/126976924) |
 | Product Owner - AI Reliability Engineering | General Dynamics Mission Systems | Remote (Telework, MA) | $158,303.00 /Yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126399377) |
 | Advanced Software Engineer - AI Reliability Engineering | General Dynamics Mission Systems | Remote (Telework, MA) | $125,275.00 /Yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126399374) |
 | Business Development Manager | Mary Free Bed Rehabilitation Hospital | Remote (IN) | $125K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126354053) |
@@ -39,9 +90,6 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Associate Territory Manager (San Francisco, CA) | Solventum | Remote (CA) | $75K–$103K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125841562) |
 | Associate Territory Manager (Orange County, CA) | Solventum | Remote (CA) | $75K–$103K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125841561) |
 | Associate Territory Manager (Fort Worth, TX) | Solventum | Remote (TX) | $75K–$103K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125841554) |
-| Cloud Sales Engineer - Enterprise & Public Sector | CrowdStrike | Remote (VA) | $135K–$205K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125804966) |
-| Senior Threat Hunting Intelligence Analyst - CAO Elite (Remote - US East / Central) | CrowdStrike | Remote (TX) | $85,000 - $120,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125804962) |
-| Senior Threat Hunting Intelligence Analyst - West (Remote) | CrowdStrike | Remote (OR) | $85K–$120K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125804960) |
 | Director, Editorial Content and Strategy | Astronomer | Remote (NY) | $210K–$280K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125800438) |
 | Senior Product Marketing Manager, Life Sciences | Qualtrics | Remote (KS) | $174K–$230K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125783480) |
 | Senior Product Marketing Manager, Technology & Telecommunications | Qualtrics | Remote (KS) | $174K–$230K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125783440) |
@@ -88,6 +136,7 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Marketing Coordinator | MD Anderson Cancer Center | Remote (TX) | $68K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125593914) |
 | Mental Health Therapist | Nexus Family Healing | Remote (ND) | $67K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125590230) |
 | Senior Human Resources Generalist | Nexus Family Healing | Remote (MN) | $65K–$75K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125590225) |
+| Software Onboarding Specialist - Chiropractic | PracticeTek | Remote (NV) | $20 - $25/Hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125589800) |
 | Senior Product Designer | Radicle Health | Remote (TX) | $120K–$140K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125585402) |
 | Customer Success Manager | Radicle Health | Remote (TX) | $75K–$85K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125585395) |
 | Data Entry Specialist, Remote | ABC Legal Services | Remote (SC) | $15.00 - $15.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125584712) |
@@ -100,7 +149,6 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Prior Authorization Specialist - Remote US | Gainwell Technologies | Remote (WI) | $30,500.00 - $43,500.00 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125519527) |
 | Client Retention Specialist - S | H&R Block | Remote (MO) | $16.06 - $24.09/Hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125501724) |
 | Associate Manager Tax Research | H&R Block | Remote (MO) | $73,400.00 - $110,100.00/Yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125501717) |
-| Vice President, Enterprise Strategy | Zelis | Remote (IL) | $224K–$284K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125496132) |
 | Bilingual Health Coach- Remote | Maxhealth | Remote (FL) | $20 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125494791) |
 | Specialist - Membership | Movement | Remote (Englewood, CO) | $22.70–$24/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125493234) |
 | Vice President, Finance_Accounting | Ecore Athletic | Remote (Lancaster, PA) | $225K–$270K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125492362) |
@@ -124,11 +172,12 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Dir, Clinical Quality Risk Manager (Remote) | Merck | Remote (Rahway, NJ) | $173K–$273K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125152818) |
 | Assoc. Dir, Quality Assurance (Remote) | Merck | Remote (Rahway, NJ) | $142K–$224K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125152816) |
 | AVP Service Sales (Enterprise Services: HR, ITSM), Public Sector | Salesforce | Remote (DC) | $239,400 - $320,200 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125149703) |
+| Product Security Lead | Salesforce | Remote (DC) | $172K–$260K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125149644) |
 | Portfolio Delivery Leader - Technology, Media and Telco (TMT) | Salesforce | Remote (GA) | $164,000 - $304,700 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125149633) |
 | Software Engineer | Healthplanone | Remote (PA) | $117K–$139K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125146645) |
 | Senior Vulnerability Management Engineer | NVIDIA USA | Remote (NC) | $172K–$338K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125140147) |
+| Senior Systems Engineer -- Agentic AI | NVIDIA USA | Remote (CA) | $232K–$442K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125140143) |
 | Senior Engineering Manager - Containers, Kubernetes, and Confidential Computing | NVIDIA USA | Remote (NV) | $285K–$546K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125140131) |
-| DSX Delivery Technical Program Manager | NVIDIA USA | Remote (NY) | $255K–$488K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125140120) |
 | Benefits Operations and Leave Coordinator | Dual North America | Remote (TN) | $75K–$95K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125134322) |
 | Brand Manager | Stanley Black & Decker | Remote (OH) | $62K–$100K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125113788) |
 | Director of Sales - Federal Markets (Remote - TX, CA, CO, FL) | Belkin International | Remote (CA) | $150K–$180K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100014) |
@@ -146,50 +195,24 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Systems Engineering Lead - AI Reliability Engineering | General Dynamics Mission Systems | Remote (Telework, MA) | $158,303.00 /Yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124873504) |
 | CT/CTH Education Customization Manager / Remote | Siemens Healthineers | Remote (Cary, NC) | $92K–$126K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124873382) |
 | Clinical Evidence Strategy Director (Remote) | Siemens Healthineers | Remote (Tarrytown, NY) | $178K–$244K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124873352) |
-| Driver CDL | Mondelez International | Remote | $31.60/hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124872970) |
 | Data Analyst 2 - Remote | UnitedHealth Group | Remote (Basking Ridge, NJ) | $91,700 - $163,700 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124871395) |
 | Business Systems Analyst - Remote | UnitedHealth Group | Remote (Eden Prairie, MN) | $72,800 - $130,000 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124871390) |
 | Director Growth and Direct Distribution - Optum Financial - Remote | UnitedHealth Group | Remote (Eden Prairie, MN) | $112,700 - $193,200 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124871382) |
 | Digital Press Operator Apprentice 3rd Shift | RR Donnelley | Remote (Cudahy, WI) | $20–$26/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124857932) |
-| Instructional Designer: Light Commercial Solutions | Carrier | Remote (FL) | $79,000.00 - $158,000.00 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124849449) |
 | Technical Director, Transmission Policy (Remote Eligible) | Southwest Power Pool | Remote (Little Rock, AR) | $175K–$231K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124846376) |
 | Field Sales Representative I | Arrow Electronics | Remote (IN) | $65K–$121K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124835175) |
+| Referral Coordinator | Humana | Remote (FL) | $39K–$49K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124832054) |
 | Associate Director, Compliance (Kentucky Medicaid Plan) | Humana | Remote (KY) | $138,900 - $191,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124831346) |
 | Sr. Manager, Expansion Sales (Chicago and Detroit) | Autodesk | Remote (IL) | $191K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124817450) |
 | Senior Director, License Compliance, AMER and EMEA | Autodesk | Remote (CT) | $223K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124817436) |
 | Business Development Representative - Fusion | Autodesk | Remote (CO) | $81K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124817431) |
-| Product Manager, AI Defense - Federal Classified Cloud (Remote) | Cisco | Remote (San Francisco, CA) | $172K–$245K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124815128) |
 | Media Analyst | Driven Brands | Remote (NC) | $60K–$107K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124811413) |
 | Field Bioinformatic Scientist - Field Bioinformatic Support | Patheon | Remote (PA) | $90K–$135K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124806146) |
-| IRT Project Manager- FSP, Remote US | Fortrea | Remote (Durham, NC) | $110K–$125K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124800697) |
-| Engineering Project Manager | Cencora | Remote (PA) | $76K–$119K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124795872) |
-| Commercial Auto Liability Claims Adjuster / Multi-Line Claim Adjuster - Remote | Ccmsi | Remote (Dallas / US-TN-Nashville, TN) | $75,000-$85,000 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124776710) |
-| Senior Sales Executive | SGS | Remote (Fairfield, NJ) | $89,000 to $120,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124745099) |
-| Accounts Receivable Specialist II - Remote | Labcorp | Remote (Burlington, NC) | $19–$20.50/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124742093) |
-| Certified Labs: Outside Sales Representative- Portland, OR | Solenis | Remote (United States of America, OR) | $70K–$100K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124711811) |
-| Senior Project Manager - North America Capital Projects | Solenis | Remote (United States of America, FL) | $108K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124711807) |
-| Manager Data Engineering | Franciscan Health | Remote (Work From Home, IN) | $117K–$161K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124677947) |
-| Senior Retirement Administration Specialist | Franciscan Health | Remote (Work From Home, IN) | $59K–$81K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124677370) |
-| Lakebase Associate Director, Public Sector | Databricks | Remote (DC) | $292K–$402K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124675863) |
-| Senior Sourcing Manager (Remote) | Stryker | Remote (Redmond, WA) | $118K–$197K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124649500) |
-| Senior Analyst, Indirect Channel Management - Remote | Stryker | Remote (Mahwah, NJ) | $70K–$111K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124649495) |
-| Manager, Downstream Marketing - Remote | Stryker | Remote (Seattle, WA) | $118K–$197K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124649443) |
-| Customer Care Associate (Part Time) | Eurofins | Remote (Plymouth, MN) | $19.00/Hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124637437) |
-| Senior Account Manager - Drug Discovery | Eurofins | Remote (Boston, MA) | $95,000 - $130,000/yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124637430) |
-| Managing Director, North America Cloud & Security GTM Leader | NTT DATA | Remote (TX) | $ 350,000.00 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124626976) |
-| Biomedical Equipment Technician Apprentice - California | GE HealthCare | Remote (CA) | $49K–$73K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124622591) |
-| Strategic Solutions Executive, Imaging | GE HealthCare | Remote (CA) | $132K–$198K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124622524) |
-| Technology Sales Support Associate Director - Senior Business Value Consultant, CCH Tagetik | Wolters Kluwer | Remote (NJ) | $111K–$199K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124616307) |
-| Director, Global Product Management - Analytical Instruments | Wabtec | Remote (Waltham, MA) | $123K–$176K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124605532) |
-| Platform Operations Engineer - Remote US | Akamai | Remote (MA) | $60,000 - $108,000/year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124605428) |
-| Sr. Data Modeler | Vuori Inc | Remote (Carlsbad, CA) | $137,300 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124604955) |
-| Senior Staff Security Engineer, AI Software Security Tooling | NBCUniversal | Remote (NY) | $145K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124603538) |
 | Director, Internal Events | International Live Events Association (ilea) | Remote (San Francisco, CA) | $150600 - $176100 per year | - | 2026-12-12 | [View](https://veritahire.com/j/126198223) |
 | Customer Service Representative - Remote | Intelogix | Remote (FL) | $16/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125654433) |
 | Bio Statistician | Adaptive Biotechnologies | Remote (WA) | $102K–$152K | - | 2026-12-12 | [View](https://veritahire.com/j/125599596) |
 | Customer Service Specialist - NAM, multiple shifts available! | WEX | Remote (ME) | $18.50 - $20.40 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/125587191) |
 | Collections Specialist | State Collection Service, Inc. | Remote (AZ) | $17.00/hour | - | 2026-12-12 | [View](https://veritahire.com/j/125584702) |
-| Health Information Specialist I | Datavant | Remote (LA) | $15/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125532056) |
 | Distributor Manager | Stonewall Kitchen | Remote (ME) | $85K–$95K | - | 2026-12-12 | [View](https://veritahire.com/j/125431168) |
 | Data Center Manager - Software & System Platforms | Qualcomm | Remote | $124K–$186K | - | 2026-12-12 | [View](https://veritahire.com/j/125056316) |
 | Provider Relations Account Executive - Cigna Healthcare - Remote | The Cigna Group | Remote (St. Louis, MO) | $128K | - | 2026-12-12 | [View](https://veritahire.com/j/125020549) |
@@ -197,11 +220,7 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Travel Inbound Sales Representative | Travel + Leisure Co. | Remote (GA) | $17.50 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124889312) |
 | Data Center HVAC Chiller Technician - Journeyman - Waco/Austin/Dallas - Union | Carrier | Remote (TX) | $38.00 - $76.00 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124849496) |
 | Commercial HVAC Chiller Service Technician Chattanooga, TN - (Union) | Carrier | Remote (NC) | $38.00-$76.00 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124849494) |
-| Fraud Investigation Specialist | Rippling | Remote (NY) | $70K–$90K | - | 2026-12-12 | [View](https://veritahire.com/j/124793958) |
-| Care Navigation Specialist - Health Professional III (Remote) | State of Colorado | Remote (Fort Collins, CO) | $65K–$92K | - | 2026-12-12 | [View](https://veritahire.com/j/124778015) |
-| Patient Access Representative (REMOTE) | Aveanna Healthcare | Remote (Oklahoma City, OK) | $17–$19/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124729177) |
 | Contact Center Advocate I | Henry Ford Health | Remote (Detroit, MI) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126314561) |
-| Solutions Engineer, Splunk - Remote | Cisco | Remote (DC) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126293166) |
 | Payment Collection and Remittance Officer | Jobs for Humanity | Remote (Los Angeles, CA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/126090283) |
 | Supplemental Staffing Recruiter/Coordinator, Talent Acquisition, FT, 8:30A-5P, REMOTE | Baptist Health | Remote (FL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125999812) |
 | Welder - Field | Morris-shea Bridge Company, Inc. | Remote (Irondale, AL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125959323) |
@@ -274,6 +293,7 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Regional Sales Manager | Service Experts | Remote (TX) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125125655) |
 | Sr. Manager, Learning Strategy - Selling Skills | The Home Depot | Remote (Atlanta, GA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124990293) |
 | Scheduler, Remote | The US Oncology Network | Remote (Nashville, TN) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124971203) |
+| Outside Sales Representative (Orlando Metro) | Fiserv | Remote (FL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124891569) |
 | Facilities Engineer | Iac Group | Remote (MI) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124853995) |
 | Systems Engineer | Crate and Barrel | Remote (IL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124852268) |
 | Principal Architect, MarTech | Crate and Barrel | Remote (IL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124852267) |
@@ -281,23 +301,9 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Backup & DR Lead (Remote) | Compqsoft Inc | Remote (Merrill, WI) | - | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124843868) |
 | Lead Security Architect | Compqsoft Inc | Remote (Merrill, WI) | - | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124843865) |
 | Referral and Scheduling Coordinator Lead | Humana | Remote (FL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124832064) |
-| Referral Coordinator | Humana | Remote (FL) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124832054) |
-| Solutions Engineer - Splunk (Remote) | Cisco | Remote (Seattle, WA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124815107) |
 | Senior Regulatory Medical Writer, Client-embedded, FSP | Patheon | Remote (NC) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124806162) |
 | Technical Support Specialist II | Patheon | Remote (TX) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124806155) |
 | Area Human Resources Manager - East Coast | Guardian Fire Services | Remote (MA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124801446) |
-| Patient Financial Services Representative I (Remote) | Essentia Health | Remote (Fargo, ND) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124785827) |
-| Sales Engineer - Automation & Electrification (East Region) | Bosch Group | Remote (Atlanta, GA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124753072) |
-| Business Intelligence Analyst Senior | Geisinger | Remote (PA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124741671) |
-| Data Analyst | Jobs for Humanity | Remote (Columbus, OH) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124659291) |
-| Analytics Engineer | Jobs for Humanity | Remote (Dallas, TX) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124659287) |
-| Biomedical Equipment Technician Apprentice - Wichita, KS | GE HealthCare | Remote (KS) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124622508) |
-| Team Leader - Deposit Operations | Fulton Bank | Remote (PA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124621209) |
-| ATI MX REP | Air Transport Services Group, Inc. | Remote (OR) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124607139) |
-| Specialty Sales Manager | Intuitive | Remote (Cleveland, OH) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124604932) |
-| Territory Sales Associate | Intuitive | Remote (Riverside, CA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124604921) |
-| Clinical Sales Representative - Future Opportunity | Intuitive | Remote (Ventura, CA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124604917) |
-| Software Development Engineer in Test | Seek Now | Remote (GA) | - | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124602426) |
 | Business Development Director | Mriglobal | Remote (DC) | - | - | 2026-12-12 | [View](https://veritahire.com/j/126003243) |
 | Customs Associate | Flexport | Remote (GA) | - | - | 2026-12-12 | [View](https://veritahire.com/j/125777105) |
 | Region Sales Manager - Pacific Northwest Territory | First American | Remote (UT) | - | - | 2026-12-12 | [View](https://veritahire.com/j/125743443) |
@@ -315,12 +321,6 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Vice President, NA, VCA - Merchant, Fintech & Digital Partners | Visa | Remote (NY) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124917765) |
 | IT Support Desk Technician II | Heartland Business Systems | Remote (WI) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124835310) |
 | IT Support Desk Technician I | Heartland Business Systems | Remote (WI) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124835308) |
-| Enterprise Messaging & Collaboration Systems Engineer - 100% Remote | Wake County | Remote (Raleigh, NC) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124718386) |
-| Geo Core Account Executive- Gaming | Databricks | Remote (CA) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124675861) |
-| Inside Service Sales Manager (Remote) | Waters | Remote (MD) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124653749) |
-| Vacation Planning Specialist (Remote) | Destination | Remote (WA) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124641349) |
-| Theme Park Vacation Planning Assistant (Remote) | Destination | Remote (FL) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124641333) |
-| Sports Travel & Event Coordinator / Remote | Destination | Remote (TX) | - | - | 2026-12-12 | [View](https://veritahire.com/j/124641327) |
 <!-- jobs:end -->
 
 ## Data and reuse
